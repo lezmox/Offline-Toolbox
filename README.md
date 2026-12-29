@@ -1,6 +1,6 @@
-# Offline Toolbox — Survival Knowledge & Offline PC Workstation (<700 MB)
+# Offline Toolbox, Survival Knowledge & Offline PC Workstation (<700 MB)
 
-A self-contained, 100% offline emergency knowledge archive and local PC workstation, built with **zero runtime npm dependencies** and a clean Swiss-grid utilitarian interface. The entire system — including Kiwix, 7 offline ZIM wikis, 56 public-domain e-books, 11 vector map layers, native FFmpeg 6.1.1, and local PDF/ZIP/Image/Crypto tools — fits strictly **under 700 MB**.
+A self-contained, 100% offline emergency knowledge archive and local PC workstation, built with **zero runtime npm dependencies** and a clean Swiss-grid utilitarian interface. The entire system, including Kiwix, 7 offline ZIM wikis, 56 public-domain e-books, 11 vector map layers, native FFmpeg 6.1.1, and local PDF/ZIP/Image/Crypto tools  fits strictly **under 700 MB**.
 
 ## Quick Start
 
@@ -13,7 +13,7 @@ npm start       # Launches http://127.0.0.1:4173 (or double-click start.bat / ./
 
 - **Windows:** Double-click `start.bat` (or run `npm start`)
 - **macOS / Linux:** Run `./start.sh` (or `npm start`)
-- Opens locally at `http://127.0.0.1:4173` — runs 100% offline with zero cloud accounts, CDNs, or telemetry.
+- Opens locally at `http://127.0.0.1:4173`, runs 100% offline with zero cloud accounts, CDNs, or telemetry.
 
 > Requires Node.js 22.5+ (uses built-in `node:sqlite`, `node:http`, `node:crypto`, and `node:zlib`).
 
