@@ -1,6 +1,6 @@
 # Offline Toolbox — Survival Knowledge & Offline PC Workstation (<700 MB)
 
-A self-contained, 100% offline emergency knowledge archive and local PC workstation inspired by [Solomon Survival Tech](https://go.solomonsurvivaltech.com/), built with **zero runtime npm dependencies** and a clean Swiss-grid utilitarian interface. The entire system — including Kiwix, 7 offline ZIM wikis, 56 public-domain e-books, 11 vector map layers, native FFmpeg 6.1.1, and local PDF/ZIP/Image/Crypto tools — fits strictly **under 700 MB**.
+A self-contained, 100% offline emergency knowledge archive and local PC workstation, built with **zero runtime npm dependencies** and a clean Swiss-grid utilitarian interface. The entire system — including Kiwix, 7 offline ZIM wikis, 56 public-domain e-books, 11 vector map layers, native FFmpeg 6.1.1, and local PDF/ZIP/Image/Crypto tools — fits strictly **under 700 MB**.
 
 ## Quick Start
 
