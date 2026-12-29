@@ -1,0 +1,612 @@
+[
+  {
+    "id": "fg-bleeding-trauma",
+    "title": "Severe Bleeding & Trauma (MARCH Protocol)",
+    "category": "Medical Emergency",
+    "urgency": "CRITICAL",
+    "readTime": "3 min",
+    "summary": "Immediate life-saving hemorrhage control, tourniquet placement, wound packing, and shock prevention when emergency services are unavailable.",
+    "warnings": [
+      "Uncontrolled arterial bleeding can be fatal in 3–5 minutes. Stop massive bleeding BEFORE airway or breathing.",
+      "Do NOT remove a soaked dressing—stack fresh gauze on top and maintain continuous firm pressure."
+    ],
+    "sections": [
+      {
+        "heading": "M — Massive Hemorrhage",
+        "steps": [
+          "Expose the wound immediately (cut/tear clothing) so you see the exact source of bleeding.",
+          "Apply direct, hard, steady pressure over the bleeding point using sterile gauze or clean cloth.",
+          "For life-threatening limb bleeding that does not stop with direct pressure: apply a tourniquet 2–3 inches (5–7 cm) ABOVE the wound (never over a joint). Tighten until bright-red bleeding completely stops and distal pulse disappears. Write the exact time of application on the tourniquet or patient's forehead.",
+          "For junctional wounds (groin, armpit, neck) where a tourniquet cannot fit: pack hemostatic or plain gauze deeply into the wound cavity and hold uninterrupted firm pressure for at least 3–5 minutes."
+        ]
+      },
+      {
+        "heading": "A — Airway",
+        "steps": [
+          "If conscious and talking, the airway is open. Allow the patient to sit in their most comfortable breathing position.",
+          "If unconscious: perform head-tilt / chin-lift (or jaw-thrust if neck/spinal injury is suspected). Clear visible vomit or debris.",
+          "Place an unconscious breathing patient in the recovery position (on their side) to prevent aspiration."
+        ]
+      },
+      {
+        "heading": "R — Respiration (Chest Injuries)",
+        "steps": [
+          "Inspect chest front and back for sucking chest wounds (bubbling blood or air movement).",
+          "Seal open chest wounds with a vented chest seal or improvised occlusive dressing (clean plastic taped on 3 sides to vent air out on exhale).",
+          "Watch for tension pneumothorax (worsening shortness of breath, blue lips, distended neck veins); burp an unvented seal if breathing worsens."
+        ]
+      },
+      {
+        "heading": "C & H — Circulation, Shock & Hypothermia",
+        "steps": [
+          "Re-check all bandages and tourniquets for re-bleeding.",
+          "Prevent hypothermia even in warm weather—trauma patients lose clotting ability when chilled. Insulate underneath the patient, remove wet clothing, and cover with a thermal blanket.",
+          "Elevate legs slightly if no pelvic/spinal injury; give small sips of oral rehydration ONLY if fully awake and no abdominal injury."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fg-cpr-choking",
+    "title": "CPR, Choking & Cardiac Arrest",
+    "category": "Medical Emergency",
+    "urgency": "CRITICAL",
+    "readTime": "2 min",
+    "summary": "Hands-only and full CPR compressions, AED use, and conscious/unconscious choking clearance for adults, children, and infants.",
+    "warnings": [
+      "Push hard and fast: 100–120 compressions per minute, depth 2–2.4 inches (5–6 cm) for adults.",
+      "Allow full chest recoil after every compression so the heart refills."
+    ],
+    "sections": [
+      {
+        "heading": "Adult CPR (Unresponsive, Not Breathing Normally)",
+        "steps": [
+          "Confirm scene safety. Tap shoulders firmly and shout to check responsiveness.",
+          "Check for normal breathing for no more than 10 seconds (occasional gasping/agonal breaths are NOT normal breathing).",
+          "Place the heel of one hand on the center of the chest (lower half of breastbone), interlock second hand on top, lock elbows.",
+          "Perform 30 hard, fast compressions at 100–120 BPM (tempo of 'Stayin' Alive').",
+          "If trained and equipped: tilt head, lift chin, pinch nose, deliver 2 rescue breaths (1 second each, watching chest rise), then immediately resume 30:2 cycles. If untrained, do continuous hands-only compressions."
+        ]
+      },
+      {
+        "heading": "Choking (Complete Airway Obstruction)",
+        "steps": [
+          "If the person can cough forcefully or speak, encourage coughing—do NOT interfere.",
+          "If silent, unable to breathe, or clutching throat: give 5 firm back blows between shoulder blades with heel of hand.",
+          "Follow with 5 abdominal thrusts (Heimlich): fist just above navel, thumb side in, pull sharply inward and upward.",
+          "Alternate 5 back blows and 5 abdominal thrusts until object clears or person becomes unresponsive (if unresponsive, lower to ground and start CPR, checking mouth before breaths)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fg-water-purification",
+    "title": "Emergency Water Purification & Hydration",
+    "category": "Water & Sanitation",
+    "urgency": "HIGH",
+    "readTime": "3 min",
+    "summary": "Proven field methods to turn suspect surface or rain water into safe drinking water: boiling, bleach disinfection, SODIS, and improvised filtration.",
+    "warnings": [
+      "Pre-filter cloudy water through clean cloth or coffee filters BEFORE chemical disinfection or UV treatment.",
+      "Use ONLY plain, unscented household bleach (sodium hypochlorite 5.25%–8.25%). NEVER use splash-less, scented, or color-safe bleach."
+    ],
+    "sections": [
+      {
+        "heading": "Method 1: Rolling Boil (Gold Standard)",
+        "steps": [
+          "Strain visible sediment through clean cloth or bandana.",
+          "Bring water to a vigorous rolling boil for 1 full minute (at altitudes above 6,500 ft / 2,000 m, boil for 3 full minutes).",
+          "Let cool naturally in a covered clean container. Pour between two clean vessels to re-aerate flat taste."
+        ]
+      },
+      {
+        "heading": "Method 2: Household Bleach Disinfection",
+        "steps": [
+          "Check label concentration (typically 6% or 8.25% sodium hypochlorite).",
+          "For 6% bleach: add 8 drops (about 1/8 tsp) per gallon (3.8 L) of clear water — or 2 drops per liter.",
+          "For 8.25% bleach: add 6 drops per gallon of clear water — or 1.5 drops per liter.",
+          "If water is cloudy or very cold, DOUBLE the dose.",
+          "Stir thoroughly and let stand for 30 minutes. It should have a faint chlorine odor; if not, repeat dose and wait 15 more minutes."
+        ]
+      },
+      {
+        "heading": "Method 3: Solar Disinfection (SODIS)",
+        "steps": [
+          "Fill clear, unscratched PET plastic bottles (<= 2 L) with clear pre-filtered water and shake for 20 seconds to oxygenate.",
+          "Lay horizontally on a dark or reflective surface in direct sunlight for at least 6 hours (or 2 full days if overcast)."
+        ]
+      },
+      {
+        "heading": "Oral Rehydration Solution (WHO Field Formula)",
+        "steps": [
+          "Mix 1 liter of SAFE purified water + 6 level teaspoons of sugar + 1/2 level teaspoon of table salt.",
+          "Stir until completely dissolved. Drink in small frequent sips for diarrhea, heat exhaustion, or dehydration."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fg-fire-shelter",
+    "title": "Cold-Weather Shelter, Hypothermia & Firecraft",
+    "category": "Shelter & Exposure",
+    "urgency": "HIGH",
+    "readTime": "4 min",
+    "summary": "Rule of 3s thermal survival: stopping conductive heat loss, building insulated debris shelters, and lighting reliable wet-weather fires.",
+    "warnings": [
+      "Exposure can kill in under 3 hours. Ground conduction strips body heat up to 25x faster than air—insulate UNDER your body first.",
+      "NEVER burn charcoal, camp stoves, or generators inside enclosed rooms or tents (carbon monoxide is odorless and lethal)."
+    ],
+    "sections": [
+      {
+        "heading": "Emergency Debris Hut Shelter",
+        "steps": [
+          "Choose high, dry ground away from dead overhead limbs ('widowmakers'), dry creek beds, and cold-air valleys.",
+          "Prop a sturdy ridgepole (9–12 ft) on a waist-high stump or forked branch, angled toward prevailing wind.",
+          "Lean rib sticks along both sides at 45 degrees, just wide enough for your body (smaller air volume traps body heat).",
+          "Pile at least 2–3 feet of dry leaves, pine needles, or grass over the entire frame, and pack 6+ inches of dry bedding INSIDE on the ground."
+        ]
+      },
+      {
+        "heading": "Wet-Weather Fire Building",
+        "steps": [
+          "Build a dry wood platform of wrist-thick logs on damp ground or snow so your ember doesn't sink into moisture.",
+          "Collect dead-standing twigs (never wood lying on wet soil) and split thicker dead branches to reach the dry heartwood; shave fine feather-sticks.",
+          "Prepare 3x more tinder, pencil-lead kindling, and thumb-thick fuel than you think you need BEFORE striking a spark.",
+          "Ignite tinder bundle, feed smallest dry twigs gradually without smothering airflow, then build a teepee or log-cabin lay."
+        ]
+      },
+      {
+        "heading": "Treating Hypothermia",
+        "steps": [
+          "Move victim out of wind/wetness, replace wet clothing with dry layers, and insulate from the ground.",
+          "Warm the CORE first (armpits, groin, neck, chest) with warm water bottles wrapped in cloth or skin-to-skin contact in a sleeping bag.",
+          "Give warm sweet liquids ONLY if fully alert and able to swallow. Never give alcohol or rub frozen extremities vigorously."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fg-cbrn-fallout",
+    "title": "Nuclear Fallout, Grid-Down & CBRN Shelter-in-Place",
+    "category": "Disaster & CBRN",
+    "urgency": "CRITICAL",
+    "readTime": "4 min",
+    "summary": "The 7-10 decay rule, maximizing shielding mass, sealing indoor air, and safe decontamination after radiological or chemical events.",
+    "warnings": [
+      "Do NOT look at a nuclear flash. Immediately drop flat, cover head, open mouth slightly, and wait for the blast wave before moving.",
+      "Do NOT use hair conditioner during radiological decontamination—conditioners bind fallout particles to hair."
+    ],
+    "sections": [
+      {
+        "heading": "First 15 Minutes: Get Inside, Stay Inside, Stay Tuned",
+        "steps": [
+          "You have ~10–15 minutes after a ground detonation before fallout arrives. Move immediately to the center of a concrete/brick building or deepest basement.",
+          "Turn off HVAC, fans, and vents; close dampers and seal exterior doors/windows if chemical plumes are nearby.",
+          "Place dense mass (concrete, dirt, stacked books, water jugs) between yourself and outside walls/roof."
+        ]
+      },
+      {
+        "heading": "The 7-10 Fallout Decay Rule",
+        "steps": [
+          "For every 7-fold increase in time after detonation, fallout radiation drops by ~90% (a factor of 10).",
+          "At 7 hours: radiation is ~10% of 1-hour level. At 49 hours (~2 days): ~1%. At 2 weeks: ~0.1%.",
+          "Remain sheltered for at least 24–72 hours unless directed to evacuate by emergency radio (NOAA / AM/FM)."
+        ]
+      },
+      {
+        "heading": "Fallout Decontamination",
+        "steps": [
+          "Remove outer clothing outside or in an entry vestibule—this removes up to 90% of radioactive dust. Bag clothing tightly.",
+          "Wash skin and hair thoroughly with warm water and plain soap/shampoo (NO conditioner). Gently blow nose and wipe eyelids/ears.",
+          "Sealed packaged food and water inside unopened containers remain safe to consume after wiping the exterior clean."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fg-land-navigation",
+    "title": "Land Navigation Without GPS",
+    "category": "Comms & Navigation",
+    "urgency": "MEDIUM",
+    "readTime": "3 min",
+    "summary": "Finding true north with sun/shadow stick, stars (Polaris & Southern Cross), watch method, pace counting, and map-compass resection.",
+    "warnings": [
+      "Never rely on moss growing on the north side of trees—moss grows wherever shade and moisture persist.",
+      "Always account for magnetic declination when transferring bearings between a magnetic compass and a grid map."
+    ],
+    "sections": [
+      {
+        "heading": "Shadow-Tip Method (Works Worldwide, Any Season)",
+        "steps": [
+          "Push a straight 3-foot stick upright into level sunlit ground and mark the exact tip of its shadow with a stone (Point 1 = WEST).",
+          "Wait 15–20 minutes as the sun moves across the sky; mark the new shadow tip with a second stone (Point 2 = EAST).",
+          "Draw a straight line from Point 1 to Point 2 for an accurate West–East line. Stand with Point 1 on your left and Point 2 on your right to face NORTH."
+        ]
+      },
+      {
+        "heading": "Night Navigation by Stars",
+        "steps": [
+          "Northern Hemisphere: Locate the Big Dipper (Ursa Major). Follow the two outer stars of the bowl ('Pointer Stars') ~5x their distance straight to Polaris (North Star) at the tail of the Little Dipper.",
+          "Southern Hemisphere: Locate the Southern Cross (Crux). Extend its long axis 4.5 times southward to find the South Celestial Pole, then drop straight down to the horizon for South."
+        ]
+      },
+      {
+        "heading": "Distance Estimation (Pace Count)",
+        "steps": [
+          "Measure how many double-steps (every time your left foot strikes) you take over 100 meters on flat terrain (typically 60–70 paces).",
+          "Adjust upward on steep uphill/soft ground and use ranger beads or pebbles in a pocket to tally every 100 meters."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fg-signaling-comms",
+    "title": "Emergency Signaling, Radio & Ground-to-Air Codes",
+    "category": "Comms & Navigation",
+    "urgency": "MEDIUM",
+    "readTime": "3 min",
+    "summary": "Universal rule of threes, SOS Morse, signal mirror aiming, ground-to-air visual symbols, and emergency radio frequencies.",
+    "warnings": [
+      "Conserve radio batteries: keep radios OFF between scheduled check-ins (e.g., top of every even hour for 5 minutes).",
+      "Transmit on low power when close; move to high elevation for VHF/UHF line-of-sight range."
+    ],
+    "sections": [
+      {
+        "heading": "Universal Distress Signals",
+        "steps": [
+          "Rule of Three: 3 whistle blasts, 3 fires in a triangle, 3 horn blasts, or 3 light flashes — pause 1 minute — repeat.",
+          "Morse SOS: · · · — — — · · · (3 short, 3 long, 3 short).",
+          "Ground-to-Air Symbols (build 10+ ft tall in high-contrast clearing): V = Require Assistance, X = Require Medical Assistance, N = No, Y = Yes, → = Proceeding in this direction."
+        ]
+      },
+      {
+        "heading": "Key Emergency Frequencies (North America / International)",
+        "steps": [
+          "NOAA Weather Radio: 162.400, 162.425, 162.450, 162.475, 162.500, 162.525, 162.550 MHz.",
+          "FRS / GMRS Wilderness Protocol: Channel 1 (462.5625 MHz) & Channel 3 (462.6125 MHz) — tone/privacy code OFF.",
+          "CB Emergency: Channel 9 (27.065 MHz AM). Marine VHF Distress: Channel 16 (156.800 MHz).",
+          "Amateur (HAM) 2m Calling: 146.520 MHz FM | 70cm Calling: 446.000 MHz FM."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fg-food-foraging",
+    "title": "Emergency Food Safety, Preservation & Universal Edibility Test",
+    "category": "Food & Water",
+    "urgency": "MEDIUM",
+    "readTime": "4 min",
+    "summary": "Power-outage fridge/freezer timelines, safe salt/smoke/drying preservation, and the US Army Universal Edibility Test for unknown plants.",
+    "warnings": [
+      "NEVER apply the Universal Edibility Test to mushrooms—many deadly fungi cause delayed liver failure days later. Avoid ALL wild mushrooms unless 100% certain.",
+      "Avoid plants with milky/discolored sap, 3-leaved clusters, umbrella-shaped white flower clusters (water hemlock), or bitter/almond odors."
+    ],
+    "sections": [
+      {
+        "heading": "Power Outage Food Timelines",
+        "steps": [
+          "Unopened refrigerator stays safe (<40°F / 4°C) for ~4 hours.",
+          "Full unopened freezer holds safe temperature for ~48 hours (half-full: ~24 hours). Eat perishables first, canned/dry staples last.",
+          "Discard meat, poultry, fish, eggs, or cooked leftovers held above 40°F for more than 2 hours."
+        ]
+      },
+      {
+        "heading": "Universal Edibility Test (Non-Fungi Plants Only)",
+        "steps": [
+          "Separate plant into parts (leaf, stem, root, bud) and test ONLY ONE part at a time. Fast 8 hours beforehand (water only).",
+          "Crush and rub a small portion on inner elbow or wrist for 15 minutes; wait 8 hours for rash/burn.",
+          "Touch prepared sample to lip for 3 minutes, then hold on tongue 15 minutes without swallowing. Stop if bitter, soapy, or burning.",
+          "Chew and swallow 1 small teaspoon; wait 8 hours. If no nausea/cramps, eat 1/4 cup and wait another 8 hours before considering safe."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fg-power-outage",
+    "title": "72-Hour Grid-Down & Blackout Action Plan",
+    "category": "Home Preparedness",
+    "urgency": "HIGH",
+    "readTime": "3 min",
+    "summary": "First-hour blackout checklist: protecting appliances, conserving water & battery power, safe heating, and sanitation without municipal utilities.",
+    "warnings": [
+      "Run portable generators at least 20 feet away from doors, windows, and vents—NEVER in a garage, even with the door open.",
+      "Unplug sensitive electronics during an outage to prevent power-restoration surge damage."
+    ],
+    "sections": [
+      {
+        "heading": "First 30 Minutes of a Major Outage",
+        "steps": [
+          "Switch off major appliances (AC, oven, dryer) and unplug computers/TVs; leave one small lamp switched ON to signal when power returns.",
+          "Fill bathtubs, clean pitchers, and jugs immediately while municipal water pressure still holds (sanitation + reserve drinking water).",
+          "Switch phones to Airplane Mode / Low Power Mode to preserve battery; check local NOAA/AM battery radio for outage scope."
+        ]
+      },
+      {
+        "heading": "Sanitation Without Running Water",
+        "steps": [
+          "Use the two-bucket toilet system: separate solid waste (lined bucket with sawdust, ash, peat, or kitty litter to control odor/flies) from liquid waste.",
+          "Maintain strict handwashing station (soap + chlorinated water) near toilet and food prep areas to prevent dysentery."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fg-knots-essential",
+    "title": "6 Essential Survival Knots & Lashings",
+    "category": "Skills & Craft",
+    "urgency": "LOW",
+    "readTime": "3 min",
+    "summary": "The six field knots that cover 95% of shelter building, rescue, hauling, and tarp rigging needs.",
+    "warnings": [
+      "Always dress (tighten neatly) and leave at least 4–6 inches of tail on critical load-bearing knots."
+    ],
+    "sections": [
+      {
+        "heading": "Core Knots",
+        "steps": [
+          "Bowline (Non-slip rescue/anchor loop): Make a small overhand loop in the standing line; pass working end up through the hole, around behind the standing line, and back down through the hole.",
+          "Clove Hitch (Fast post/pole tie-off): Wrap around pole, cross over standing line, wrap again, tuck under final wrap. Finish with two half-hitches for security.",
+          "Taut-Line Hitch / Midshipman's Hitch (Adjustable tarp guyline): Pass around stake, tie two wraps inside the loop toward stake and one locking wrap outside. Slide to adjust tension.",
+          "Square / Reef Knot (Bandages & light bundles — NOT for heavy loads): Right over left and under, then left over right and under.",
+          "Trucker's Hitch (3:1 mechanical advantage for cinching loads/ridgelines): Tie an alpine butterfly or slip loop mid-line, run working end around anchor and back through the loop, pull tight and lock with two half-hitches.",
+          "Square Lashing (Joining two poles at 90°): Start with a clove hitch on vertical pole, wrap over-and-under both poles 3–4 times, add 2 tight frapping turns between poles, finish with a clove hitch."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fg-burns-wounds",
+    "title": "Burns, Wound Cleaning, Infection & Closure Alternatives",
+    "category": "Medical Emergency",
+    "urgency": "HIGH",
+    "readTime": "4 min",
+    "summary": "Thermal and chemical burn triage, high-volume wound irrigation, safe non-suture closure, and early recognition of wound sepsis.",
+    "warnings": [
+      "NEVER apply ice, butter, oil, toothpaste, or raw ointments to fresh thermal burns—they deepen tissue injury and trap heat.",
+      "Do NOT close animal bites, deep puncture wounds, crush injuries, or wounds older than 12 hours tightly; trapping bacteria causes abscess or tetanus.",
+      "Airway burns (singed nasal hairs, soot in mouth, hoarse voice, burns from enclosed-space fire) can swell shut rapidly—prioritize urgent evacuation."
+    ],
+    "sections": [
+      {
+        "heading": "Thermal & Chemical Burn Care",
+        "steps": [
+          "Stop the burning process immediately. Remove rings, watches, belts, and non-adherent clothing before swelling begins (do NOT peel melted fabric stuck to skin).",
+          "Cool minor and moderate thermal burns with cool (not icy) clean running water for 10–20 minutes. For chemical burns, brush off dry powder first, then flush continuously for 20–30 minutes.",
+          "Leave intact blisters UNBROKEN—they act as a sterile biological dressing. Cover loosely with sterile non-stick gauze or clean plastic wrap (never wrap tightly around limbs).",
+          "Estimate severity using the Palm Rule (patient's palm + fingers ≈ 1% of body surface area). Full-thickness (white/charred/painless) burns, burns >10% BSA, or burns to face, hands, feet, groin, or major joints require aggressive oral/IV rehydration and definitive care."
+        ]
+      },
+      {
+        "heading": "Wound Irrigation & Debridement",
+        "steps": [
+          "Control bleeding first, then wash your hands and wear gloves if available.",
+          "Irrigate thoroughly with at least 500–1,000 mL of potable or boiled-and-cooled saline (1 tsp salt per liter of boiled water) under steady pressure using an irrigation syringe or punctured clean bag.",
+          "Remove visible dirt, gravel, wood splinters, or dead tissue gently with alcohol-cleaned tweezers. Avoid pouring full-strength hydrogen peroxide or rubbing alcohol into deep tissue—it damages healing cells."
+        ]
+      },
+      {
+        "heading": "Closure Alternatives (Without Sutures)",
+        "steps": [
+          "Clean, linear, low-tension lacerations (<12 hours old, not over a joint) can be approximated with Steri-Strips, butterfly bandages, or improvised medical tape strips placed perpendicular to the wound.",
+          "For scalp wounds with sufficient hair, twist small hair strands from opposite edges together and secure with a drop of skin glue or tiny band (Hair Apposition Technique).",
+          "Apply a thin film of plain petroleum jelly or triple-antibiotic ointment to keep the surface moist, cover with sterile gauze, and change dressings daily (or whenever wet/soiled)."
+        ]
+      },
+      {
+        "heading": "Recognizing Infection & Sepsis",
+        "steps": [
+          "Outline the current edge of redness around any serious wound with a pen and write the time so you can track whether redness is spreading.",
+          "Danger signs: expanding redness beyond the pen line, worsening throbbing pain after 48 hours, pus/foul odor, red streaks moving up a limb, fever (>100.4°F / 38°C), chills, or confusion.",
+          "If a closed wound develops pus or spreading redness, remove closure strips to allow drainage, soak in warm clean saline 15 minutes 3x daily, and seek antibiotics/medical care."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fg-fractures-splinting",
+    "title": "Fractures, Dislocations & Improvised Splinting",
+    "category": "Medical Emergency",
+    "urgency": "HIGH",
+    "readTime": "4 min",
+    "summary": "CMS circulation checks, open-fracture infection control, joint immobilization, and field splinting with improvised materials.",
+    "warnings": [
+      "Check CMS (Circulation, Motor, Sensation) below the injury BEFORE and AFTER splinting. Loss of pulse or cold/blue fingers or toes is a limb-threatening emergency.",
+      "Do NOT push protruding bone ends back inside an open fracture—irrigate gently, cover with moist sterile gauze, and splint in position found.",
+      "Suspect spinal injury in any fall from height, vehicle crash, or head trauma: immobilize head and neck in neutral inline position and avoid unnecessary movement."
+    ],
+    "sections": [
+      {
+        "heading": "Assessment & CMS Check",
+        "steps": [
+          "Expose the injured limb carefully (cut clothing along seams) and compare with the uninjured side for deformity, swelling, bruising, or open skin.",
+          "Check Circulation (capillary refill <2 seconds in nail beds, radial or pedal pulse, warmth), Motor (wiggle fingers/toes), and Sensation (light touch on distal skin).",
+          "If the limb is severely angulated AND has no distal pulse/capillary refill, apply gentle, steady inline traction once to restore alignment and recheck CMS immediately."
+        ]
+      },
+      {
+        "heading": "Improvised Splinting Rules",
+        "steps": [
+          "Immobilize the joint ABOVE and the joint BELOW a long-bone fracture (for a joint injury, immobilize the bones above and below the joint).",
+          "Use rigid supports (SAM splint, rolled magazines, cardboard, trekking poles, straight sticks, or padded boards) with generous soft padding (socks, cloth, foam) in all hollow gaps and bony prominences.",
+          "Secure splint ties firmly above and below the fracture site—NEVER directly over the break. Leave fingers or toes exposed to recheck warmth and color every 30 minutes.",
+          "For upper-limb injuries, add a triangular sling and swathe (binding arm gently to torso) to prevent jostling during transport."
+        ]
+      },
+      {
+        "heading": "Open Fractures, Ribs & Pelvis",
+        "steps": [
+          "Open fracture: stop bleeding with direct pressure around (not directly crushing) bone ends, flush visible debris with clean saline, cover with moist sterile dressing, and splint without forcing bone inward.",
+          "Pelvic fracture (severe hip/groin pain after high-energy trauma): bind a folded sheet or wide belt snugly around the greater trochanters (hip bones, not waist) and tie knees/ankles gently together to reduce internal bleeding.",
+          "Rib fractures: NEVER wrap tight bandages around the chest (causes pneumonia). Encourage slow deep breaths, splint externally with a pillow held over the painful area while coughing, and watch for shortness of breath."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fg-heat-dehydration",
+    "title": "Heat Exhaustion, Heatstroke & Electrolyte Management",
+    "category": "Medical Emergency",
+    "urgency": "HIGH",
+    "readTime": "3 min",
+    "summary": "Distinguishing heat exhaustion from lethal heatstroke, rapid evaporative and cold-water cooling, and preventing hyponatremia.",
+    "warnings": [
+      "Heatstroke (altered mental status, confusion, slurred speech, seizures, or collapse with core temp >=104°F / 40°C) is immediately fatal—COOL FIRST, transport second.",
+      "Do NOT force fluids into a confused, vomiting, or unconscious person (aspiration risk).",
+      "Drinking excessive plain water without sodium during heavy sweating can cause lethal hyponatremia (brain swelling)—always replace electrolytes."
+    ],
+    "sections": [
+      {
+        "heading": "Heat Exhaustion vs. Heatstroke",
+        "steps": [
+          "Heat Exhaustion: alert and oriented, heavy sweating, pale/clammy skin, dizziness, headache, nausea, muscle cramps, rapid pulse.",
+          "Heatstroke (CRITICAL): confusion, agitation, staggering, slurred speech, fainting, seizures, or coma. Skin may be hot and dry OR drenched in sweat (especially in exertional heatstroke).",
+          "Any heat-exposed patient with abnormal behavior or mental status MUST be treated as heatstroke immediately."
+        ]
+      },
+      {
+        "heading": "Rapid Emergency Cooling (Heatstroke)",
+        "steps": [
+          "Move victim into shade immediately and strip excess clothing and gear.",
+          "Best method: cold-water immersion (tarp taco filled with cold water/ice and water, keeping head above water) until mental status clears or core temperature drops below 102°F (38.8°C).",
+          "If immersion is unavailable: continuously douse skin with cool water while vigorously fanning (evaporative cooling) and apply wet cold cloths or ice packs to neck, armpits, and groin.",
+          "Stop aggressive cooling once shivering starts or core temperature reaches ~101–102°F to avoid overshoot hypothermia; monitor continuously for rebound fever."
+        ]
+      },
+      {
+        "heading": "Hydration & Electrolyte Replacement",
+        "steps": [
+          "For alert heat-exhaustion patients: rest flat with legs elevated in shade and sip Oral Rehydration Solution (1 L safe water + 6 level tsp sugar + 1/2 level tsp salt) steadily over 30–60 minutes.",
+          "Monitor urine color as a field hydration gauge: pale straw = hydrated; dark amber/infrequent = dehydrated.",
+          "In extreme heat (>90°F / 32°C), work during dawn/dusk, enforce 15-minute shade breaks per hour, and limit plain water intake to <=1 L/hour unless paired with salty food or electrolytes."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fg-bites-poisoning",
+    "title": "Snakebites, Stings, Toxic Ingestion & Carbon Monoxide",
+    "category": "Medical Emergency",
+    "urgency": "CRITICAL",
+    "readTime": "4 min",
+    "summary": "Evidence-based envenomation first aid, anaphylaxis response, household/chemical poisoning triage, and carbon monoxide rescue.",
+    "warnings": [
+      "For snakebites: NEVER cut the wound, suck out venom, apply ice, use electric shock, or apply a tight tourniquet—all increase tissue death and amputation risk.",
+      "NEVER induce vomiting for swallowed acids, bleach, lye, gasoline, lamp oil, or in a drowsy/unconscious patient.",
+      "Do NOT enter a confined room where someone collapsed from suspected carbon monoxide or chemical fumes without ventilating first or you will become a second victim."
+    ],
+    "sections": [
+      {
+        "heading": "Venomous Snakebites (Pit Vipers & Elapids)",
+        "steps": [
+          "Move the victim safely away from the snake; do NOT attempt to catch or kill it (note color/shape from a safe distance only).",
+          "Keep the patient calm and completely still to slow lymphatic spread. Remove rings, bracelets, watches, and tight shoes/clothing before rapid swelling begins.",
+          "Wash the bite gently with soap and water, cover with a dry sterile dressing, and immobilize the limb in a neutral position at or slightly below heart level.",
+          "Mark the leading edge of swelling with a pen and write the time every 15–30 minutes; transport urgently for antivenom (even if initial pain is mild)."
+        ]
+      },
+      {
+        "heading": "Insect Stings, Ticks & Anaphylaxis",
+        "steps": [
+          "Scrape out honeybee stingers sideways with a flat card/fingernail (do not squeeze venom sac). Wash and apply a cool compress.",
+          "Remove ticks promptly by grasping straight at the skin surface with fine tweezers and pulling upward with steady, even pressure—never burn or coat in oil.",
+          "Anaphylaxis signs (hives + throat tightness, wheezing, swollen tongue/lips, dizziness, drop in blood pressure): inject epinephrine (0.3 mg adult / 0.15 mg child) into the outer mid-thigh immediately; repeat in 5–15 minutes if symptoms persist. Keep patient lying flat with legs raised (or upright if breathing is severely labored)."
+        ]
+      },
+      {
+        "heading": "Toxic Ingestion & Contact Poisons",
+        "steps": [
+          "Identify exact substance, estimated amount, and time of exposure; save the container or vomit sample for reference.",
+          "Skin/eye exposure: remove contaminated clothing and flush skin or eyes with copious clean water for at least 15–20 minutes.",
+          "Swallowed caustics or hydrocarbons: rinse mouth and spit out; if fully awake and able to swallow, small sips of water may dilute irritants—do NOT induce vomiting.",
+          "Activated charcoal (if available and patient is fully alert, ingested non-caustic/non-metal/non-hydrocarbon toxin within 1 hour): 1 g/kg adult dose (typically 50 g) mixed in water. Never give to drowsy patients."
+        ]
+      },
+      {
+        "heading": "Carbon Monoxide (CO) Poisoning",
+        "steps": [
+          "Symptoms: sudden headache, dizziness, nausea, confusion, drowsiness, or multiple household members/pets falling ill simultaneously near a generator, heater, stove, or vehicle.",
+          "Immediately move everyone outdoors to fresh air, shut off combustion appliances only if safe to do so, and open doors/windows from outside.",
+          "Monitor breathing closely; start CPR if unresponsive and not breathing normally. High-flow oxygen (or prolonged fresh air + medical evaluation) is required even after symptoms ease."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fg-sanitation-disease",
+    "title": "Outbreak Hygiene, Latrine Construction & Diarrheal Illness",
+    "category": "Water & Sanitation",
+    "urgency": "MEDIUM",
+    "readTime": "4 min",
+    "summary": "Preventing cholera, dysentery, and norovirus when municipal sewage fails: safe pit latrines, bleach disinfection ratios, and dehydration care.",
+    "warnings": [
+      "Diarrheal illness kills through rapid dehydration and electrolyte loss—especially in children and elderly—not from starvation. Start Oral Rehydration Solution at the first watery stool.",
+      "NEVER mix household bleach with ammonia, vinegar, or toilet-bowl acids—this releases lethal chlorine or chloramine gas."
+    ],
+    "sections": [
+      {
+        "heading": "Emergency Field Latrine Siting & Construction",
+        "steps": [
+          "Site latrines at least 200 feet (60 m) AWAY from and DOWNHILL of any well, spring, creek, lake, or food preparation area, and at least 50 feet from sleeping quarters.",
+          "For short-term (1–3 days): dig cat-holes 6–8 inches deep in organic topsoil; cover immediately with soil after use.",
+          "For groups (>3 days): dig a narrow trench latrine 1 foot wide, 2–3 feet deep, and 3–4 feet long. After each use, cover waste with 2 inches of loose dirt, wood ash, or hydrated lime to block flies and odor. Backfill completely and mound soil when within 12 inches of surface."
+        ]
+      },
+      {
+        "heading": "Surface Disinfection & Handwashing",
+        "steps": [
+          "Build a dedicated handwashing station (spigot jug + soap + greywater catch basin) directly outside every latrine and kitchen area.",
+          "General hard-surface disinfection (0.1% chlorine): mix 4 teaspoons (20 mL) of 5–6% plain bleach per liter of water (or 1/3 cup per gallon). Contact time: 5–10 minutes.",
+          "Heavy contamination / vomit / diarrheal spills (0.5% chlorine): mix 1 part 5–6% bleach to 9 parts water. Wear gloves, wipe gross solids first, apply solution for 10 minutes, then ventilate."
+        ]
+      },
+      {
+        "heading": "Managing Diarrheal Illness & Quarantine",
+        "steps": [
+          "Isolate sick individuals to a separate sleeping area and dedicated toilet bucket; boil or bleach-soak soiled linens separately.",
+          "Give WHO Oral Rehydration Solution (1 L safe water + 6 level tsp sugar + 1/2 level tsp salt) after every loose stool: 100–200 mL for small children, 250–500 mL for adults, in frequent small sips even if nauseated.",
+          "Red flags requiring urgent medical care: bloody stools, high fever (>102°F / 38.9°C), inability to keep fluids down for >12 hours, sunken eyes, dry mouth, no urine for 8+ hours, or lethargy."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fg-electrical-battery",
+    "title": "Off-Grid DC/Solar Wiring, Battery Safety & Generator Hookup",
+    "category": "Home Preparedness",
+    "urgency": "MEDIUM",
+    "readTime": "4 min",
+    "summary": "Safe portable generator connections, 12V/24V battery bank fusing, solar charge-controller wiring sequence, and electrical shock response.",
+    "warnings": [
+      "NEVER backfeed a household wall outlet with a double-male 'suicide cord'—it energizes exterior power lines at thousands of volts and can kill utility workers or ignite house wiring.",
+      "Short-circuiting a 12V car or LiFePO4 battery delivers hundreds of amps instantly, melting wrenches, causing severe arc burns, or exploding lead-acid cells."
+    ],
+    "sections": [
+      {
+        "heading": "Safe Portable Generator Operation",
+        "steps": [
+          "Position generator outdoors at least 20 feet from doors, windows, soffit vents, and garages, with exhaust pointed away from living spaces; shield from direct rain with an open-sided canopy (never an enclosed box).",
+          "Connect loads using heavy-duty outdoor extension cords (12 AWG or 10 AWG rated for full amperage) OR through a properly installed manual transfer switch / main-breaker interlock kit.",
+          "Shut the generator OFF and allow the engine to cool for at least 10–15 minutes before refueling—spilled gasoline on a hot muffler flashes immediately.",
+          "Check oil level at every refuel (many portable generators shut down on low oil and require oil changes every 50–100 hours of continuous runtime)."
+        ]
+      },
+      {
+        "heading": "12V/24V Battery & Solar Charge-Controller Wiring",
+        "steps": [
+          "Remove metal rings, watches, and necklaces before touching battery terminals. Always disconnect NEGATIVE (-) first and reconnect NEGATIVE (-) last.",
+          "Install an inline fuse or DC circuit breaker on the POSITIVE (+) cable within 7 inches (18 cm) of the battery terminal, sized to protect the wire gauge (e.g., 10 AWG <= 30 A, 8 AWG <= 50 A, 4 AWG <= 100 A).",
+          "Solar hookup sequence (CRITICAL): connect BATTERY to the charge controller FIRST so it auto-detects 12V/24V voltage, then connect SOLAR PANELS second. Disconnect in reverse order (panels first, battery last).",
+          "Ventilate flooded lead-acid batteries outdoors (they emit explosive hydrogen gas while charging) and avoid discharging lead-acid below 50% capacity (~12.0V resting) to preserve battery life."
+        ]
+      },
+      {
+        "heading": "Electrical Shock & Wire Sizing Quick Reference",
+        "steps": [
+          "If someone is being shocked, NEVER touch them directly while they remain in contact with the live source. Shut off the breaker/generator first or separate them using a dry non-conductive object (wooden broom handle, dry rope).",
+          "Once clear of power, check responsiveness and breathing immediately; start CPR if pulseless/not breathing, and inspect for hidden entry/exit burn wounds.",
+          "Power rule: Watts = Volts × Amps (e.g., a 600W inverter load on a 12V battery draws ~55–60 Amps DC after losses—never run high-wattage inverters through a 10A cigarette-lighter socket)."
+        ]
+      }
+    ]
+  }
+]

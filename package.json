@@ -1,0 +1,15 @@
+{
+  "name": "offline-toolbox",
+  "version": "1.0.0",
+  "description": "Compact (<600MB) self-contained offline survival knowledge system inspired by Solomon Survival Tech — Wikipedia, Medical/Survival ZIMs, Public-Domain E-Books, Offline World Maps, Encrypted Vault, Translator & Field Guides.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "setup": "node scripts/setup-data.mjs",
+    "index": "node scripts/build-index.mjs",
+    "verify": "node scripts/verify.mjs"
+  }
+}

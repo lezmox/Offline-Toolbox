@@ -1,0 +1,678 @@
+{
+  "generatedAt": "2026-12-29T03:55:26.901Z",
+  "categories": [
+    {
+      "name": "Medical & Health",
+      "group": "Health",
+      "description": "Home medical manuals, nursing, herbal remedies, and maternal care."
+    },
+    {
+      "name": "Farming & Livestock",
+      "group": "Agriculture",
+      "description": "Crop cultivation, vegetable gardening, beekeeping, composting, dairy & poultry."
+    },
+    {
+      "name": "Food Preservation",
+      "group": "Food",
+      "description": "Canning, drying, curing, pickling, root storage, and off-grid cookbooks."
+    },
+    {
+      "name": "Construction & Carpentry",
+      "group": "Shelter",
+      "description": "Woodwork joints, dwelling construction, carpentry, and rustic structures."
+    },
+    {
+      "name": "Trades & Smithing",
+      "group": "Crafts",
+      "description": "Blacksmithing, practical forging, and traditional household skills."
+    },
+    {
+      "name": "Engineering & Electrical",
+      "group": "Engineering",
+      "description": "Electrical engineering guides, circuits, generators, and machinery."
+    },
+    {
+      "name": "Wilderness & Woodcraft",
+      "group": "Survival",
+      "description": "Campcraft, woodcraft, bushcraft, and classic scouting manuals."
+    },
+    {
+      "name": "Comms & Radio",
+      "group": "Comms",
+      "description": "Amateur radio handbooks, antennas, Morse, and field communications."
+    },
+    {
+      "name": "Science & Botany",
+      "group": "Science",
+      "description": "Botany, chemistry, plant identification, and foundational science references."
+    },
+    {
+      "name": "Mathematics & Astronomy",
+      "group": "Science",
+      "description": "Arithmetic, algebra, calculus, practical astronomy, and celestial navigation."
+    },
+    {
+      "name": "Education & History",
+      "group": "Education",
+      "description": "Classic McGuffey primers, readers, and world history for offline education."
+    }
+  ],
+  "books": [
+    {
+      "id": "pg-27943",
+      "pgId": 27943,
+      "title": "The Home Medical Library, Volume 1",
+      "author": "Kenelm Winslow",
+      "category": "Medical & Health",
+      "summary": "Foundational first aid, emergency treatment, infectious diseases, and household medicine.",
+      "file": "pg-27943.txt.gz",
+      "format": "txt",
+      "bytes": 128059
+    },
+    {
+      "id": "pg-70887",
+      "pgId": 70887,
+      "title": "The Mothercraft Manual",
+      "author": "Mary L. Read",
+      "category": "Medical & Health",
+      "summary": "Practical guide to maternal care, infant health, nutrition, and home nursing.",
+      "file": "pg-70887.txt.gz",
+      "format": "txt",
+      "bytes": 300095
+    },
+    {
+      "id": "pg-54568",
+      "pgId": 54568,
+      "title": "A Handbook of Invalid Cooking",
+      "author": "Mary A. Boland",
+      "category": "Medical & Health",
+      "summary": "Clinical nutrition and restorative meal preparation for nurses and caretakers.",
+      "file": "pg-54568.txt.gz",
+      "format": "txt",
+      "bytes": 174425
+    },
+    {
+      "id": "pg-19352",
+      "pgId": 19352,
+      "title": "Herbal Simples Approved for Modern Uses of Cure",
+      "author": "William Thomas Fernie",
+      "category": "Medical & Health",
+      "summary": "Compendium of traditional medicinal herbs, infusions, poultices, and botanical remedies.",
+      "file": "pg-19352.txt.gz",
+      "format": "txt",
+      "bytes": 455635
+    },
+    {
+      "id": "pg-49513",
+      "pgId": 49513,
+      "title": "The Complete Herbal",
+      "author": "Nicholas Culpeper",
+      "category": "Medical & Health",
+      "summary": "Classic reference of medicinal plants, botanical descriptions, and historical preparations.",
+      "file": "pg-49513.txt.gz",
+      "format": "txt",
+      "bytes": 477220
+    },
+    {
+      "id": "pg-79304",
+      "pgId": 79304,
+      "title": "What to Do in Cases of Accidents and Emergencies",
+      "author": "J. B. Lawrence",
+      "category": "Medical & Health",
+      "summary": "Immediate first-aid symptoms, emergency treatment, and poison remedies and antidotes for family use.",
+      "file": "pg-79304.txt.gz",
+      "format": "txt",
+      "bytes": 53927
+    },
+    {
+      "id": "pg-51813",
+      "pgId": 51813,
+      "title": "The Bee-keeper's Manual",
+      "author": "Henry Taylor",
+      "category": "Farming & Livestock",
+      "summary": "Practical management of honeybees, hives, swarms, honey extraction, and seasonal care.",
+      "file": "pg-51813.txt.gz",
+      "format": "txt",
+      "bytes": 112720
+    },
+    {
+      "id": "pg-16744",
+      "pgId": 16744,
+      "title": "Pratt's Practical Pointers on Livestock & Poultry",
+      "author": "Pratt Food Co.",
+      "category": "Farming & Livestock",
+      "summary": "Husbandry, feeding, shelter, and disease care for cattle, swine, sheep, horses, and poultry.",
+      "file": "pg-16744.txt.gz",
+      "format": "txt",
+      "bytes": 69102
+    },
+    {
+      "id": "pg-8502",
+      "pgId": 8502,
+      "title": "Common Diseases of Farm Animals",
+      "author": "Robert Alexander Craig",
+      "category": "Farming & Livestock",
+      "summary": "Practical veterinary manual covering livestock diagnosis, wound care, sanitation, and animal diseases.",
+      "file": "pg-8502.txt.gz",
+      "format": "txt",
+      "bytes": 174836
+    },
+    {
+      "id": "pg-39791",
+      "pgId": 39791,
+      "title": "Farm Mechanics: Machinery and Its Use",
+      "author": "Herbert A. Shearer",
+      "category": "Farming & Livestock",
+      "summary": "Practical agricultural engineering, farm buildings, machinery upkeep, and labor-saving tools.",
+      "file": "pg-39791.txt.gz",
+      "format": "txt",
+      "bytes": 108631
+    },
+    {
+      "id": "pg-58592",
+      "pgId": 58592,
+      "title": "Milch Cows and Dairy Farming",
+      "author": "Charles L. Flint",
+      "category": "Farming & Livestock",
+      "summary": "Dairy cattle breeding, pasture management, milking, butter, and cheese production.",
+      "file": "pg-58592.txt.gz",
+      "format": "txt",
+      "bytes": 245905
+    },
+    {
+      "id": "pg-4342",
+      "pgId": 4342,
+      "title": "Organic Gardener's Composting",
+      "author": "Steve Solomon",
+      "category": "Farming & Livestock",
+      "summary": "Soil fertility, hot/cold composting ratios, humus building, and sustainable garden nutrition.",
+      "file": "pg-4342.txt.gz",
+      "format": "txt",
+      "bytes": 146495
+    },
+    {
+      "id": "pg-9550",
+      "pgId": 9550,
+      "title": "Manual of Gardening (2nd Edition)",
+      "author": "L. H. Bailey",
+      "category": "Farming & Livestock",
+      "summary": "Comprehensive guide to vegetable beds, fruit trees, soil preparation, pruning, and propagation.",
+      "file": "pg-9550.txt.gz",
+      "format": "txt",
+      "bytes": 337778
+    },
+    {
+      "id": "pg-67813",
+      "pgId": 67813,
+      "title": "Field, Forest and Farm",
+      "author": "Jean-Henri Fabre",
+      "category": "Farming & Livestock",
+      "summary": "Clear explanations of soils, grafting, crops, pests, forestry, and natural agriculture.",
+      "file": "pg-67813.txt.gz",
+      "format": "txt",
+      "bytes": 172157
+    },
+    {
+      "id": "pg-16232",
+      "pgId": 16232,
+      "title": "The Culture of Vegetables and Flowers From Seeds and Roots",
+      "author": "Sutton & Sons",
+      "category": "Farming & Livestock",
+      "summary": "Complete seed-to-harvest handbook for root crops, brassicas, legumes, and year-round vegetables.",
+      "file": "pg-16232.txt.gz",
+      "format": "txt",
+      "bytes": 391428
+    },
+    {
+      "id": "pg-13775",
+      "pgId": 13775,
+      "title": "Every Step in Canning: The Cold-Pack Method",
+      "author": "Grace Viall Gray",
+      "category": "Food Preservation",
+      "summary": "Step-by-step home canning of fruits, vegetables, meats, soups, and sterilization schedules.",
+      "file": "pg-13775.txt.gz",
+      "format": "txt",
+      "bytes": 128673
+    },
+    {
+      "id": "pg-59977",
+      "pgId": 59977,
+      "title": "Canning, Freezing, Storing Garden Produce",
+      "author": "USDA Bulletin",
+      "category": "Food Preservation",
+      "summary": "USDA guidance on pressure canning, water-bath processing, drying, and root-cellar storage.",
+      "file": "pg-59977.txt.gz",
+      "format": "txt",
+      "bytes": 93759
+    },
+    {
+      "id": "pg-9939",
+      "pgId": 9939,
+      "title": "Library of Cookery Vol. 5: Canning, Drying & Pickling",
+      "author": "Woman's Institute",
+      "category": "Food Preservation",
+      "summary": "Fruit drying, jelly making, pickling, brining, vinegar curing, and long-term pantry planning.",
+      "file": "pg-9939.txt.gz",
+      "format": "txt",
+      "bytes": 209657
+    },
+    {
+      "id": "pg-1084",
+      "pgId": 1084,
+      "title": "Recipes Tried and True",
+      "author": "Ladies of First Presbyterian",
+      "category": "Food Preservation",
+      "summary": "Scratch cooking from basic staples: breads, soups, preserves, baking, and household staples.",
+      "file": "pg-1084.txt.gz",
+      "format": "txt",
+      "bytes": 61675
+    },
+    {
+      "id": "pg-21531",
+      "pgId": 21531,
+      "title": "Woodwork Joints: How Set Out, Made & Used",
+      "author": "William Fairham",
+      "category": "Construction & Carpentry",
+      "summary": "Mortise-and-tenon, dovetail, scarf, housing, and structural timber joinery without power tools.",
+      "file": "pg-21531.txt.gz",
+      "format": "txt",
+      "bytes": 71984
+    },
+    {
+      "id": "pg-43574",
+      "pgId": 43574,
+      "title": "Carpentry and Woodwork",
+      "author": "Edwin W. Foster",
+      "category": "Construction & Carpentry",
+      "summary": "Hand tool sharpening, framing, timber selection, workbench building, and structural carpentry.",
+      "file": "pg-43574.txt.gz",
+      "format": "txt",
+      "bytes": 182005
+    },
+    {
+      "id": "pg-41668",
+      "pgId": 41668,
+      "title": "Rustic Carpentry",
+      "author": "Paul N. Hasluck",
+      "category": "Construction & Carpentry",
+      "summary": "Building shelters, fences, bridges, benches, and outbuildings from unmilled round timber.",
+      "file": "pg-41668.txt.gz",
+      "format": "txt",
+      "bytes": 49720
+    },
+    {
+      "id": "pg-67636",
+      "pgId": 67636,
+      "title": "Useful Arts in the Construction of Dwelling Houses",
+      "author": "John W. Parker",
+      "category": "Construction & Carpentry",
+      "summary": "Foundations, masonry, bricklaying, lime mortar, framing, roofing, and plumbing basics.",
+      "file": "pg-67636.txt.gz",
+      "format": "txt",
+      "bytes": 179373
+    },
+    {
+      "id": "pg-62312",
+      "pgId": 62312,
+      "title": "Concrete Construction for the Home and the Farm",
+      "author": "Atlas Portland Cement Co.",
+      "category": "Construction & Carpentry",
+      "summary": "Concrete mixing ratios, formwork, foundations, cisterns, walks, walls, and structural masonry.",
+      "file": "pg-62312.txt.gz",
+      "format": "txt",
+      "bytes": 67273
+    },
+    {
+      "id": "pg-69285",
+      "pgId": 69285,
+      "title": "A Manual of Face Brick Construction",
+      "author": "American Face Brick Assoc.",
+      "category": "Construction & Carpentry",
+      "summary": "Bricklaying bonds, mortar formulation, wall reinforcement, arches, chimneys, and masonry craft.",
+      "file": "pg-69285.txt.gz",
+      "format": "txt",
+      "bytes": 74669
+    },
+    {
+      "id": "pg-61880",
+      "pgId": 61880,
+      "title": "The Construction of the Small House",
+      "author": "H. Vandervoort Walsh",
+      "category": "Construction & Carpentry",
+      "summary": "Complete guide to framing, stone/brick masonry, roofing, insulation, heating, and plumbing.",
+      "file": "pg-61880.txt.gz",
+      "format": "txt",
+      "bytes": 129954
+    },
+    {
+      "id": "pg-69488",
+      "pgId": 69488,
+      "title": "Practical Forging and Art Smithing",
+      "author": "Thomas F. Googerty",
+      "category": "Trades & Smithing",
+      "summary": "Forge fire management, drawing out, upsetting, welding iron, hardening, and tempering tool steel.",
+      "file": "pg-69488.txt.gz",
+      "format": "txt",
+      "bytes": 44136
+    },
+    {
+      "id": "pg-58318",
+      "pgId": 58318,
+      "title": "The Blacksmith in Eighteenth-Century Williamsburg",
+      "author": "Harold B. Gill",
+      "category": "Trades & Smithing",
+      "summary": "Traditional ironworking tools, bellows, coal/charcoal hearths, and repair of farm hardware.",
+      "file": "pg-58318.txt.gz",
+      "format": "txt",
+      "bytes": 21052
+    },
+    {
+      "id": "pg-65120",
+      "pgId": 65120,
+      "title": "Harper's Household Handbook",
+      "author": "Harper & Brothers",
+      "category": "Trades & Smithing",
+      "summary": "Practical manual for soapmaking, textiles, repair, cleaning, food storage, and home maintenance.",
+      "file": "pg-65120.txt.gz",
+      "format": "txt",
+      "bytes": 81529
+    },
+    {
+      "id": "pg-53143",
+      "pgId": 53143,
+      "title": "Henley's Twentieth Century Formulas, Recipes and Processes",
+      "author": "Gardner D. Hiscox",
+      "category": "Trades & Smithing",
+      "summary": "Encyclopedic workshop reference of adhesives, soaps, alloys, waterproofing, chemicals, and trade formulas.",
+      "file": "pg-53143.txt.gz",
+      "format": "txt",
+      "bytes": 1221446
+    },
+    {
+      "id": "pg-21534",
+      "pgId": 21534,
+      "title": "Textiles and Clothing",
+      "author": "Kate Heintz Watson",
+      "category": "Trades & Smithing",
+      "summary": "Natural fibers, spinning, weaving, hand sewing stitches, darning, mending, and garment making.",
+      "file": "pg-21534.txt.gz",
+      "format": "txt",
+      "bytes": 91324
+    },
+    {
+      "id": "pg-31630",
+      "pgId": 31630,
+      "title": "Hand-Loom Weaving: A Manual for School and Home",
+      "author": "Mattie Phipps Todd",
+      "category": "Trades & Smithing",
+      "summary": "Building and warping simple looms, weave structures, natural dyeing, and home cloth production.",
+      "file": "pg-31630.txt.gz",
+      "format": "txt",
+      "bytes": 59995
+    },
+    {
+      "id": "pg-13510",
+      "pgId": 13510,
+      "title": "Knots, Splices and Rope Work",
+      "author": "A. Hyatt Verrill",
+      "category": "Trades & Smithing",
+      "summary": "Complete handbook of bends, hitches, loops, splices, lashings, and load-bearing cordage.",
+      "file": "pg-13510.txt.gz",
+      "format": "txt",
+      "bytes": 22807
+    },
+    {
+      "id": "pg-38384",
+      "pgId": 38384,
+      "title": "Hawkins Electrical Guide, Vol. 1",
+      "author": "N. Hawkins",
+      "category": "Engineering & Electrical",
+      "summary": "Electricity fundamentals, magnetism, circuits, batteries, dynamos, and wiring diagrams.",
+      "file": "pg-38384.txt.gz",
+      "format": "txt",
+      "bytes": 108344
+    },
+    {
+      "id": "pg-49252",
+      "pgId": 49252,
+      "title": "Hawkins Electrical Guide, Vol. 6",
+      "author": "N. Hawkins",
+      "category": "Engineering & Electrical",
+      "summary": "Alternating current generators, transformers, induction, power distribution, and fault diagnosis.",
+      "file": "pg-49252.txt.gz",
+      "format": "txt",
+      "bytes": 118455
+    },
+    {
+      "id": "pg-50846",
+      "pgId": 50846,
+      "title": "Mechanics of the Household",
+      "author": "E. S. Keene",
+      "category": "Engineering & Electrical",
+      "summary": "Domestic water supply, pumps, plumbing, heating systems, ventilation, and household mechanics.",
+      "file": "pg-50846.txt.gz",
+      "format": "txt",
+      "bytes": 245535
+    },
+    {
+      "id": "pg-23319",
+      "pgId": 23319,
+      "title": "Mechanical Drawing Self-Taught",
+      "author": "Joshua Rose",
+      "category": "Engineering & Electrical",
+      "summary": "Applied geometry, shop projections, gear layout, and practical mechanical drafting.",
+      "file": "pg-23319.txt.gz",
+      "format": "txt",
+      "bytes": 127949
+    },
+    {
+      "id": "pg-34607",
+      "pgId": 34607,
+      "title": "Woodcraft and Camping",
+      "author": "George Washington Sears (Nessmuk)",
+      "category": "Wilderness & Woodcraft",
+      "summary": "Classic lightweight wilderness survival: shelters, campfires, axes, outdoor cooking, and navigation.",
+      "file": "pg-34607.txt.gz",
+      "format": "txt",
+      "bytes": 86458
+    },
+    {
+      "id": "pg-44215",
+      "pgId": 44215,
+      "title": "The Book of Camp-Lore and Woodcraft",
+      "author": "Dan Beard",
+      "category": "Wilderness & Woodcraft",
+      "summary": "Fire-making without matches, council fires, camp kitchens, packing, tracking, and axe craft.",
+      "file": "pg-44215.txt.gz",
+      "format": "txt",
+      "bytes": 119266
+    },
+    {
+      "id": "pg-28255",
+      "pgId": 28255,
+      "title": "Shelters, Shacks and Shanties",
+      "author": "Daniel Carter Beard",
+      "category": "Wilderness & Woodcraft",
+      "summary": "Practical wilderness shelter building from lean-tos and bark huts to log cabins and stone fireplaces.",
+      "file": "pg-28255.txt.gz",
+      "format": "txt",
+      "bytes": 102564
+    },
+    {
+      "id": "pg-29558",
+      "pgId": 29558,
+      "title": "Boy Scouts Handbook (First Edition)",
+      "author": "Boy Scouts of America",
+      "category": "Wilderness & Woodcraft",
+      "summary": "Knots, signaling, tracking, first aid, tree/plant identification, compass work, and campcraft.",
+      "file": "pg-29558.txt.gz",
+      "format": "txt",
+      "bytes": 276458
+    },
+    {
+      "id": "pg-40958",
+      "pgId": 40958,
+      "title": "The Seaman's Friend",
+      "author": "Richard Henry Dana",
+      "category": "Wilderness & Woodcraft",
+      "summary": "Practical seamanship, maritime navigation, rigging, knots, weather reading, and vessel handling.",
+      "file": "pg-40958.txt.gz",
+      "format": "txt",
+      "bytes": 162782
+    },
+    {
+      "id": "pg-6934",
+      "pgId": 6934,
+      "title": "The Radio Amateur's Hand Book",
+      "author": "A. Frederick Collins",
+      "category": "Comms & Radio",
+      "summary": "Crystal and tube receivers, antennas, Morse code, wavelengths, and off-grid radio construction.",
+      "file": "pg-6934.txt.gz",
+      "format": "txt",
+      "bytes": 120646
+    },
+    {
+      "id": "pg-33757",
+      "pgId": 33757,
+      "title": "The Elements of Botany",
+      "author": "Joseph Y. Bergen",
+      "category": "Science & Botany",
+      "summary": "Plant anatomy, seed germination, photosynthesis, ecology, and botanical classification.",
+      "file": "pg-33757.txt.gz",
+      "format": "txt",
+      "bytes": 191776
+    },
+    {
+      "id": "pg-39423",
+      "pgId": 39423,
+      "title": "Manual of the Botany of the Northern United States",
+      "author": "Asa Gray",
+      "category": "Science & Botany",
+      "summary": "Field flora key for identifying wild plants, trees, grasses, and native North American species.",
+      "file": "pg-39423.txt.gz",
+      "format": "txt",
+      "bytes": 815243
+    },
+    {
+      "id": "pg-14474",
+      "pgId": 14474,
+      "title": "The Chemical History of a Candle",
+      "author": "Michael Faraday",
+      "category": "Science & Botany",
+      "summary": "Clear experimental introduction to combustion, gases, oxidation, water chemistry, and heat.",
+      "file": "pg-14474.txt.gz",
+      "format": "txt",
+      "bytes": 77011
+    },
+    {
+      "id": "pg-30775",
+      "pgId": 30775,
+      "title": "Elements of Chemistry",
+      "author": "Antoine Laurent Lavoisier",
+      "category": "Science & Botany",
+      "summary": "Foundational chemistry of elements, conservation of mass, acids, salts, and laboratory apparatus.",
+      "file": "pg-30775.txt.gz",
+      "format": "txt",
+      "bytes": 212467
+    },
+    {
+      "id": "pg-40706",
+      "pgId": 40706,
+      "title": "An Introduction to the History of Science",
+      "author": "Walter Libby",
+      "category": "Science & Botany",
+      "summary": "Core principles of physics, chemistry, astronomy, medicine, and scientific method.",
+      "file": "pg-40706.txt.gz",
+      "format": "txt",
+      "bytes": 175011
+    },
+    {
+      "id": "pg-68662",
+      "pgId": 68662,
+      "title": "Elements of Arithmetic",
+      "author": "Augustus De Morgan",
+      "category": "Mathematics & Astronomy",
+      "summary": "Foundational arithmetic, fractions, decimals, ratios, proportions, and practical computation.",
+      "file": "pg-68662.txt.gz",
+      "format": "txt",
+      "bytes": 156455
+    },
+    {
+      "id": "pg-38536",
+      "pgId": 38536,
+      "title": "A Review of Algebra",
+      "author": "Romeyn Henry Rivenburg",
+      "category": "Mathematics & Astronomy",
+      "summary": "Concise practical review of algebra: factoring, linear and quadratic equations, exponents, radicals, and progressions.",
+      "file": "pg-38536.txt.gz",
+      "format": "txt",
+      "bytes": 33769
+    },
+    {
+      "id": "pg-53396",
+      "pgId": 53396,
+      "title": "Practical Talks by an Astronomer",
+      "author": "Harold Jacoby",
+      "category": "Mathematics & Astronomy",
+      "summary": "Celestial navigation at sea, finding time and latitude by stars, constellations, and eclipses.",
+      "file": "pg-53396.txt.gz",
+      "format": "txt",
+      "bytes": 93032
+    },
+    {
+      "id": "pg-35461",
+      "pgId": 35461,
+      "title": "A Short History of the World",
+      "author": "H. G. Wells",
+      "category": "Education & History",
+      "summary": "Concise world history spanning ancient civilizations, agriculture, science, and modern society.",
+      "file": "pg-35461.txt.gz",
+      "format": "txt",
+      "bytes": 273388
+    },
+    {
+      "id": "pg-14642",
+      "pgId": 14642,
+      "title": "McGuffey's Eclectic Primer",
+      "author": "William Holmes McGuffey",
+      "category": "Education & History",
+      "summary": "Foundational phonics, alphabet, and early reading lessons for children.",
+      "file": "pg-14642.txt.gz",
+      "format": "txt",
+      "bytes": 8123
+    },
+    {
+      "id": "pg-14640",
+      "pgId": 14640,
+      "title": "McGuffey's First Eclectic Reader",
+      "author": "William Holmes McGuffey",
+      "category": "Education & History",
+      "summary": "Grade 1 phonics, vocabulary building, and structured reading comprehension.",
+      "file": "pg-14640.txt.gz",
+      "format": "txt",
+      "bytes": 16135
+    },
+    {
+      "id": "pg-14668",
+      "pgId": 14668,
+      "title": "McGuffey's Second Eclectic Reader",
+      "author": "William Holmes McGuffey",
+      "category": "Education & History",
+      "summary": "Grade 2 reading passages, articulation, spelling, and everyday lessons.",
+      "file": "pg-14668.txt.gz",
+      "format": "txt",
+      "bytes": 39031
+    },
+    {
+      "id": "pg-14766",
+      "pgId": 14766,
+      "title": "McGuffey's Third Eclectic Reader",
+      "author": "William Holmes McGuffey",
+      "category": "Education & History",
+      "summary": "Grade 3 literature, grammar, elocution, and critical reading exercises.",
+      "file": "pg-14766.txt.gz",
+      "format": "txt",
+      "bytes": 57687
+    }
+  ]
+}

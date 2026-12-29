@@ -1,0 +1,479 @@
+{
+  "languages": [
+    { "code": "en", "name": "English", "native": "English" },
+    { "code": "es", "name": "Spanish", "native": "Español" },
+    { "code": "fr", "name": "French", "native": "Français" },
+    { "code": "de", "name": "German", "native": "Deutsch" },
+    { "code": "pt", "name": "Portuguese", "native": "Português" },
+    { "code": "it", "name": "Italian", "native": "Italiano" },
+    { "code": "ru", "name": "Russian", "native": "Русский" },
+    { "code": "ar", "name": "Arabic", "native": "العربية" },
+    { "code": "zh", "name": "Mandarin", "native": "中文" },
+    { "code": "ja", "name": "Japanese", "native": "日本語" }
+  ],
+  "phrases": [
+    {
+      "category": "Medical Emergency",
+      "en": "I need a doctor immediately.",
+      "translations": {
+        "es": { "text": "Necesito un médico inmediatamente.", "phonetic": "neh-seh-SEE-toh oon MEH-dee-koh een-meh-dyah-tah-MEN-teh" },
+        "fr": { "text": "J'ai besoin d'un médecin immédiatement.", "phonetic": "zhay buh-ZWAN dun mayd-SAN ee-may-dyat-MAHN" },
+        "de": { "text": "Ich brauche sofort einen Arzt.", "phonetic": "ikh BROW-kheh zoh-FORT EYE-nen ahrtst" },
+        "pt": { "text": "Preciso de um médico imediatamente.", "phonetic": "preh-SEE-zoo jee oom MEH-jee-koo ee-meh-jah-tah-MEN-chee" },
+        "it": { "text": "Ho bisogno di un medico immediatamente.", "phonetic": "oh bee-ZOH-nyoh dee oon MEH-dee-koh eem-meh-dyah-tah-MEN-teh" },
+        "ru": { "text": "Мне срочно нужен врач.", "phonetic": "mnyeh SROCH-nuh NOO-zhen vrach" },
+        "ar": { "text": "أحتاج إلى طبيب فوراً.", "phonetic": "ah-TAAJ ee-laa ta-BEEB FOW-ran" },
+        "zh": { "text": "我立刻需要医生。", "phonetic": "wǒ lì-kè xū-yào yī-shēng" },
+        "ja": { "text": "すぐに医者が必要です。", "phonetic": "su-gu ni i-sha ga hi-tsu-yō de-su" }
+      }
+    },
+    {
+      "category": "Medical Emergency",
+      "en": "This person is bleeding heavily.",
+      "translations": {
+        "es": { "text": "Esta persona está sangrando mucho.", "phonetic": "EHS-tah pehr-SOH-nah ehs-TAH sahn-GRAHN-doh MOO-choh" },
+        "fr": { "text": "Cette personne saigne abondamment.", "phonetic": "set pehr-SUN sen-yuh ah-bohn-dah-MAHN" },
+        "de": { "text": "Diese Person blutet stark.", "phonetic": "DEE-zeh pehr-ZOHN BLOO-tet shtark" },
+        "pt": { "text": "Esta pessoa está sangrando muito.", "phonetic": "EHS-tah peh-SOH-ah ehs-TAH sahn-GRAHN-doo MWEEN-too" },
+        "it": { "text": "Questa persona sta sanguinando molto.", "phonetic": "KWEHS-tah pehr-SOH-nah stah sahn-gwee-NAHN-doh MOHL-toh" },
+        "ru": { "text": "У этого человека сильное кровотечение.", "phonetic": "oo EH-tuh-vuh cheh-luh-VYEH-kuh SEEL-nuh-yeh krah-vuh-tyeh-CHEH-nee-yeh" },
+        "ar": { "text": "هذا الشخص ينزف بشدة.", "phonetic": "HAA-dhaa ash-SHAKHS YAN-zif bi-SHID-dah" },
+        "zh": { "text": "这个人大量出血。", "phonetic": "zhè-ge rén dà-liàng chū-xuè" },
+        "ja": { "text": "この人はひどく出血しています。", "phonetic": "ko-no hi-to wa hi-do-ku shuk-ke-tsu shi-te i-ma-su" }
+      }
+    },
+    {
+      "category": "Medical Emergency",
+      "en": "Where is the nearest hospital or clinic?",
+      "translations": {
+        "es": { "text": "¿Dónde está el hospital o clínica más cercana?", "phonetic": "DOHN-deh ehs-TAH ehl ohs-pee-TAHL oh KLEE-nee-kah mahs sehr-KAH-nah" },
+        "fr": { "text": "Où est l'hôpital ou la clinique la plus proche ?", "phonetic": "oo eh loh-pee-TAHL oo lah klee-NEEK lah ploo prohsh" },
+        "de": { "text": "Wo ist das nächste Krankenhaus?", "phonetic": "voh ist dahs NEKHS-teh KRAHN-ken-hows" },
+        "pt": { "text": "Onde fica o hospital ou clínica mais próxima?", "phonetic": "OHN-jee FEE-kah oo ohs-pee-TAHL ow KLEE-nee-kah my-ees PROH-see-mah" },
+        "it": { "text": "Dov'è l'ospedale o la clinica più vicina?", "phonetic": "doh-VEH lohs-peh-DAH-leh oo lah KLEE-nee-kah pyoo vee-CHEE-nah" },
+        "ru": { "text": "Где ближайшая больница?", "phonetic": "gdyeh blee-ZHYE-shuh-yuh bahl-NEE-tsuh" },
+        "ar": { "text": "أين أقرب مستشفى أو عيادة؟", "phonetic": "AY-na AQ-rab mus-TASH-faa aw ee-YAA-dah" },
+        "zh": { "text": "最近的医院或诊所在哪里？", "phonetic": "zuì-jìn de yī-yuàn huò zhěn-suǒ zài nǎ-lǐ" },
+        "ja": { "text": "一番近い病院はどこですか？", "phonetic": "i-chi-ban chi-ka-i byō-in wa do-ko de-su ka" }
+      }
+    },
+    {
+      "category": "Medical Emergency",
+      "en": "I have allergies / I need medication.",
+      "translations": {
+        "es": { "text": "Tengo alergias / Necesito medicina.", "phonetic": "TEHN-goh ah-LEHR-hyahs / neh-seh-SEE-toh meh-dee-SEE-nah" },
+        "fr": { "text": "J'ai des allergies / J'ai besoin de médicaments.", "phonetic": "zhay day zah-lehr-ZHEE / zhay buh-ZWAN duh may-dee-kah-MAHN" },
+        "de": { "text": "Ich habe Allergien / Ich brauche Medikamente.", "phonetic": "ikh HAH-beh ah-lehr-GEE-en / ikh BROW-kheh meh-dee-kah-MEN-teh" },
+        "pt": { "text": "Tenho alergias / Preciso de remédio.", "phonetic": "TEH-nyoo ah-lehr-ZHEE-ahs / preh-SEE-zoo jee heh-MEH-jee-oo" },
+        "it": { "text": "Ho allergie / Ho bisogno di medicine.", "phonetic": "oh ahl-lehr-JEE-eh / oh bee-ZOH-nyoh dee meh-dee-CHEE-neh" },
+        "ru": { "text": "У меня аллергия / Мне нужно лекарство.", "phonetic": "oo myeh-NYAH ah-lyehr-GEE-yuh / mnyeh NOOZH-nuh lyeh-KAR-stvuh" },
+        "ar": { "text": "لدي حساسية / أحتاج إلى دواء.", "phonetic": "la-DAY-ya ha-saa-SEE-yah / ah-TAAJ ee-laa da-WAA" },
+        "zh": { "text": "我有过敏 / 我需要药物。", "phonetic": "wǒ yǒu guò-mǐn / wǒ xū-yào yào-wù" },
+        "ja": { "text": "アレルギーがあります / 薬が必要です。", "phonetic": "a-re-ru-gī ga a-ri-ma-su / ku-su-ri ga hi-tsu-yō de-su" }
+      }
+    },
+    {
+      "category": "Medical Emergency",
+      "en": "This person is unconscious and not breathing.",
+      "translations": {
+        "es": { "text": "Esta persona está inconsciente y no respira.", "phonetic": "EHS-tah pehr-SOH-nah ehs-TAH een-kohn-SYEHN-teh ee noh rehs-PEE-rah" },
+        "fr": { "text": "Cette personne est inconsciente et ne respire pas.", "phonetic": "set pehr-SUN eh tan-kohn-SYAHNT ay nuh rehs-PEER pah" },
+        "de": { "text": "Diese Person ist bewusstlos und atmet nicht.", "phonetic": "DEE-zeh pehr-ZOHN ist beh-VOOST-lohs oont AHT-met nikht" },
+        "pt": { "text": "Esta pessoa está inconsciente e não respira.", "phonetic": "EHS-tah peh-SOH-ah ehs-TAH een-kohn-SYEHN-chee ee nowm hehs-PEE-rah" },
+        "it": { "text": "Questa persona è priva di sensi e non respira.", "phonetic": "KWEHS-tah pehr-SOH-nah eh PREE-vah dee SEHN-see eh nohn rehs-PEE-rah" },
+        "ru": { "text": "Этот человек без сознания и не дышит.", "phonetic": "EH-tuht cheh-luh-VYEHK byehz sahz-NAH-nee-yuh ee nyeh DY-sheet" },
+        "ar": { "text": "هذا الشخص فاقد للوعي ولا يتنفس.", "phonetic": "HAA-dhaa ash-SHAKHS FAA-qid lil-WA-yee wa laa ya-ta-NAF-fas" },
+        "zh": { "text": "这个人昏迷且没有呼吸。", "phonetic": "zhè-ge rén hūn-mí qiě méi-yǒu hū-xī" },
+        "ja": { "text": "この人は意識がなく呼吸していません。", "phonetic": "ko-no hi-to wa i-shi-ki ga na-ku ko-kyū shi-te i-ma-sen" }
+      }
+    },
+    {
+      "category": "Medical Emergency",
+      "en": "I have a broken bone or severe burn.",
+      "translations": {
+        "es": { "text": "Tengo un hueso roto o una quemadura grave.", "phonetic": "TEHN-goh oon WEH-soh ROH-toh oh OO-nah keh-mah-DOO-rah GRAH-beh" },
+        "fr": { "text": "J'ai un os cassé ou une brûlure grave.", "phonetic": "zhay un oh kah-SAY oo oon broo-LOOR grahv" },
+        "de": { "text": "Ich habe einen Knochenbruch oder eine schwere Verbrennung.", "phonetic": "ikh HAH-beh EYE-nen KNOH-khen-brookh OH-der EYE-neh SHVEH-reh fehr-BREH-noong" },
+        "pt": { "text": "Tenho um osso quebrado ou queimadura grave.", "phonetic": "TEH-nyoo oom OH-soo keh-BRAH-doo ow kay-mah-DOO-rah GRAH-vee" },
+        "it": { "text": "Ho un osso rotto o una grave ustione.", "phonetic": "oh oon OHS-soh ROHT-toh oh OO-nah GRAH-veh oo-STYOH-neh" },
+        "ru": { "text": "У меня перелом кости или сильный ожог.", "phonetic": "oo myeh-NYAH pyeh-ryeh-LOHM KOHS-tee EE-lee SEEL-nyy ah-ZHOHK" },
+        "ar": { "text": "لدي كسر في العظم أو حرق شديد.", "phonetic": "la-DAY-ya KAS-run fil-AZM aw HAR-qun sha-DEED" },
+        "zh": { "text": "我骨折了或严重烧伤。", "phonetic": "wǒ gǔ-zhé le huò yán-zhòng shāo-shāng" },
+        "ja": { "text": "骨折かひどいやけどをしています。", "phonetic": "kos-se-tsu ka hi-do-i ya-ke-do o shi-te i-ma-su" }
+      }
+    },
+    {
+      "category": "Water & Food",
+      "en": "Is this water safe to drink?",
+      "translations": {
+        "es": { "text": "¿Es segura esta agua para beber?", "phonetic": "ehs seh-GOO-rah EHS-tah AH-gwah PAH-rah beh-BEHR" },
+        "fr": { "text": "Cette eau est-elle potable ?", "phonetic": "set oh eh-tel poh-TAH-bluh" },
+        "de": { "text": "Ist dieses Wasser trinkbar?", "phonetic": "ist DEE-zes VAH-ser TRINK-bar" },
+        "pt": { "text": "Esta água é potável?", "phonetic": "EHS-tah AH-gwah eh poh-TAH-vew" },
+        "it": { "text": "Quest'acqua è potabile?", "phonetic": "kwehst-AHK-wah eh poh-TAH-bee-leh" },
+        "ru": { "text": "Эту воду безопасно пить?", "phonetic": "EH-too VOH-doo byeh-zuh-PAHS-nuh peet" },
+        "ar": { "text": "هل هذا الماء صالح للشرب؟", "phonetic": "hal HAA-dhaa al-MAA SAA-lih lish-SHURB" },
+        "zh": { "text": "这水能安全饮用吗？", "phonetic": "zhè shuǐ néng ān-quán yǐn-yòng ma" },
+        "ja": { "text": "この水は飲めますか？", "phonetic": "ko-no mi-zu wa no-me-ma-su ka" }
+      }
+    },
+    {
+      "category": "Water & Food",
+      "en": "We need clean drinking water and food.",
+      "translations": {
+        "es": { "text": "Necesitamos agua potable y comida.", "phonetic": "neh-seh-see-TAH-mohs AH-gwah poh-TAH-bleh ee koh-MEE-dah" },
+        "fr": { "text": "Nous avons besoin d'eau potable et de nourriture.", "phonetic": "noo zah-VOHN buh-ZWAN doh poh-TAH-bluh ay duh noo-ree-TOOR" },
+        "de": { "text": "Wir brauchen sauberes Trinkwasser und Essen.", "phonetic": "veer BROW-khen ZOW-beh-res TRINK-vah-ser oont EHS-sen" },
+        "pt": { "text": "Precisamos de água limpa e comida.", "phonetic": "preh-see-ZAH-moos jee AH-gwah LEEM-pah ee koh-MEE-dah" },
+        "it": { "text": "Abbiamo bisogno di acqua potabile e cibo.", "phonetic": "ahb-BYAH-moh bee-ZOH-nyoh dee AHK-wah poh-TAH-bee-leh eh CHEE-boh" },
+        "ru": { "text": "Нам нужна чистая питьевая вода и еда.", "phonetic": "nahm noozh-NAH CHEES-tuh-yuh peet-yeh-VAH-yuh vah-DAH ee yeh-DAH" },
+        "ar": { "text": "نحتاج إلى ماء نظيف وطعام.", "phonetic": "nah-TAAJ ee-laa MAA na-ZEEF wa ta-AAM" },
+        "zh": { "text": "我们需要干净的饮用水和食物。", "phonetic": "wǒ-men xū-yào gān-jìng de yǐn-yòng-shuǐ hé shí-wù" },
+        "ja": { "text": "きれいな飲み水と食べ物が必要です。", "phonetic": "ki-rei na no-mi-mi-zu to ta-be-mo-no ga hi-tsu-yō de-su" }
+      }
+    },
+    {
+      "category": "Water & Food",
+      "en": "We must boil this water before drinking.",
+      "translations": {
+        "es": { "text": "Debemos hervir esta agua antes de beberla.", "phonetic": "deh-BEH-mohs ehr-BEER EHS-tah AH-gwah AHN-tehs deh beh-BEHR-lah" },
+        "fr": { "text": "Nous devons faire bouillir cette eau avant de la boire.", "phonetic": "noo duh-VOHN fehr boo-YEER set oh ah-VAHN duh lah bwar" },
+        "de": { "text": "Wir müssen dieses Wasser vor dem Trinken abkochen.", "phonetic": "veer MOO-sen DEE-zes VAH-ser for dehm TRINK-en AHP-koh-khen" },
+        "pt": { "text": "Devemos ferver esta água antes de beber.", "phonetic": "deh-VEH-moos fehr-VEHR EHS-tah AH-gwah AHN-chees jee beh-BEHR" },
+        "it": { "text": "Dobbiamo bollire quest'acqua prima di berla.", "phonetic": "dohb-BYAH-moh bohl-LEE-reh kwehst-AHK-wah PREE-mah dee BEHR-lah" },
+        "ru": { "text": "Эту воду нужно прокипятить перед питьём.", "phonetic": "EH-too VOH-doo NOOZH-nuh prah-kee-pyah-TEET PYEH-ryeht peet-YOHM" },
+        "ar": { "text": "يجب غلي هذا الماء قبل شربه.", "phonetic": "YA-jib GHAL-yoo HAA-dhaa al-MAA QAB-la SHUR-bi-hi" },
+        "zh": { "text": "喝之前必须把这水烧开。", "phonetic": "hē zhī-qián bì-xū bǎ zhè shuǐ shāo-kāi" },
+        "ja": { "text": "飲む前にこの水を沸騰させる必要があります。", "phonetic": "no-mu ma-e ni ko-no mi-zu o fut-tō sa-se-ru hi-tsu-yō ga a-ri-ma-su" }
+      }
+    },
+    {
+      "category": "Water & Food",
+      "en": "Do you have baby formula, milk, or dry food?",
+      "translations": {
+        "es": { "text": "¿Tiene fórmula para bebé, leche o comida seca?", "phonetic": "TYEH-neh FOHR-moo-lah PAH-rah beh-BEH, LEH-cheh oh koh-MEE-dah SEH-kah" },
+        "fr": { "text": "Avez-vous du lait maternisé, du lait ou des aliments secs ?", "phonetic": "ah-vay-VOO doo leh mah-tehr-nee-ZAY, doo leh oo day zah-lee-MAHN sek" },
+        "de": { "text": "Haben Sie Babynahrung, Milch oder trockene Lebensmittel?", "phonetic": "HAH-ben zee BAY-bee-nah-roong, milkh OH-der TROH-keh-neh LAY-bens-mi-tel" },
+        "pt": { "text": "Você tem fórmula infantil, leite ou alimentos secos?", "phonetic": "voh-SEH tehm FOHR-moo-lah een-fahn-CHEEL, LAY-chee ow ah-lee-MEHN-toos SEH-koos" },
+        "it": { "text": "Ha latte in polvere per neonati, latte o cibo secco?", "phonetic": "ah LAHT-teh een POHL-veh-reh pehr neh-oh-NAH-tee, LAHT-teh oh CHEE-boh SEHK-koh" },
+        "ru": { "text": "У вас есть детское питание, молоко или сухие продукты?", "phonetic": "oo vahs yest DYEHT-skuh-yeh pee-TAH-nee-yeh, mah-lah-KOH EE-lee soo-KHEE-yeh prah-DOOK-ty" },
+        "ar": { "text": "هل لديك حليب أطفال أو حليب أو طعام جاف؟", "phonetic": "hal la-DAY-ka ha-LEEB at-FAAL aw ha-LEEB aw ta-AAM jaa-f" },
+        "zh": { "text": "你有婴儿奶粉、牛奶或干粮吗？", "phonetic": "nǐ yǒu yīng-ér nǎi-fěn, niú-nǎi huò gān-liáng ma" },
+        "ja": { "text": "粉ミルク、牛乳、または乾物はありますか？", "phonetic": "ko-na mi-ru-ku, gyū-nyū, ma-ta wa kan-bu-tsu wa a-ri-ma-su ka" }
+      }
+    },
+    {
+      "category": "Water & Food",
+      "en": "Where can we find a well, spring, or store?",
+      "translations": {
+        "es": { "text": "¿Dónde podemos encontrar un pozo, manantial o tienda?", "phonetic": "DOHN-deh poh-DEH-mohs ehn-kohn-TRAHR oon POH-soh, mah-nahn-TYAHL oh TYEHN-dah" },
+        "fr": { "text": "Où peut-on trouver un puits, une source ou un magasin ?", "phonetic": "oo puh-tohn troo-VAY un pwee, oon soorss oo un mah-gah-ZAN" },
+        "de": { "text": "Wo finden wir einen Brunnen, eine Quelle oder ein Geschäft?", "phonetic": "voh FIN-den veer EYE-nen BROO-nen, EYE-neh KVEH-leh OH-der eye-n geh-SHEFT" },
+        "pt": { "text": "Onde podemos encontrar um poço, nascente ou loja?", "phonetic": "OHN-jee poh-DEH-moos ehn-kohn-TRAHR oom POH-soo, nah-SEHN-chee ow LOH-zhah" },
+        "it": { "text": "Dove possiamo trovare un pozzo, una sorgente o un negozio?", "phonetic": "DOH-veh pohs-SYAH-moh troh-VAH-reh oon POHT-tsoh, OO-nah sohr-JEHN-teh oh oon neh-GOH-tsyoh" },
+        "ru": { "text": "Где найти колодец, родник или магазин?", "phonetic": "gdyeh nye-TEE kah-LOH-dyehts, rahd-NEEK EE-lee mah-gah-ZEEN" },
+        "ar": { "text": "أين يمكننا إيجاد بئر أو نبع أو متجر؟", "phonetic": "AY-na yum-KI-nu-naa ee-JAAD bi-r aw NAB-aa aw MAT-jar" },
+        "zh": { "text": "哪里可以找到水井、泉水或商店？", "phonetic": "nǎ-lǐ kě-yǐ zhǎo-dào shuǐ-jǐng, quán-shuǐ huò shāng-diàn" },
+        "ja": { "text": "井戸、湧き水、またはお店はどこにありますか？", "phonetic": "i-do, wa-ki-mi-zu, ma-ta wa o-mi-se wa do-ko ni a-ri-ma-su ka" }
+      }
+    },
+    {
+      "category": "Safety & Shelter",
+      "en": "Help! Emergency!",
+      "translations": {
+        "es": { "text": "¡Ayuda! ¡Emergencia!", "phonetic": "ah-YOO-dah! eh-mehr-HEHN-syah!" },
+        "fr": { "text": "Au secours ! Urgence !", "phonetic": "oh suh-KOOR! oor-ZHAHNSS!" },
+        "de": { "text": "Hilfe! Notfall!", "phonetic": "HIL-feh! NOHT-fahl!" },
+        "pt": { "text": "Socorro! Emergência!", "phonetic": "soh-KOH-hoo! eh-mehr-ZHEHN-syah!" },
+        "it": { "text": "Aiuto! Emergenza!", "phonetic": "ah-YOO-toh! eh-mehr-JEHN-tsah!" },
+        "ru": { "text": "Помогите! Чрезвычайная ситуация!", "phonetic": "pah-mah-GEE-tyeh! chryez-vy-CHYE-nuh-yuh see-too-AH-tsee-yuh!" },
+        "ar": { "text": "النجدة! حالة طوارئ!", "phonetic": "an-NAJ-dah! HAA-lat ta-WAA-ri!" },
+        "zh": { "text": "救命！紧急情况！", "phonetic": "jiù-mìng! jǐn-jí qíng-kuàng!" },
+        "ja": { "text": "助けて！緊急です！", "phonetic": "ta-su-ke-te! kin-kyū de-su!" }
+      }
+    },
+    {
+      "category": "Safety & Shelter",
+      "en": "Where is a safe shelter?",
+      "translations": {
+        "es": { "text": "¿Dónde hay un refugio seguro?", "phonetic": "DOHN-deh eye oon reh-FOO-hyoh seh-GOO-roh" },
+        "fr": { "text": "Où y a-t-il un abri sûr ?", "phonetic": "oo ee ah-teel un ah-BREE soor" },
+        "de": { "text": "Wo gibt es einen sicheren Schutzraum?", "phonetic": "voh geept ehs EYE-nen ZIKH-eh-ren SHOOTS-rowm" },
+        "pt": { "text": "Onde há um abrigo seguro?", "phonetic": "OHN-jee ah oom ah-BREE-goo seh-GOO-roo" },
+        "it": { "text": "Dov'è un rifugio sicuro?", "phonetic": "doh-VEH oon ree-FOO-joh see-KOO-roh" },
+        "ru": { "text": "Где находится безопасное убежище?", "phonetic": "gdyeh nah-KHOH-deet-syuh byeh-zuh-PAHS-nuh-yeh oo-BYEH-zhee-shcheh" },
+        "ar": { "text": "أين يوجد ملجأ آمن؟", "phonetic": "AY-na YOO-jad MAL-ja AA-min" },
+        "zh": { "text": "哪里有安全的避难所？", "phonetic": "nǎ-lǐ yǒu ān-quán de bì-nàn-suǒ" },
+        "ja": { "text": "安全な避難所はどこですか？", "phonetic": "an-zen na hi-nan-jo wa do-ko de-su ka" }
+      }
+    },
+    {
+      "category": "Safety & Shelter",
+      "en": "Danger! Do not go there.",
+      "translations": {
+        "es": { "text": "¡Peligro! No vaya allí.", "phonetic": "peh-LEE-groh! noh VAH-yah ah-YEE" },
+        "fr": { "text": "Danger ! N'y allez pas.", "phonetic": "dahn-ZHAY! nee ah-LAY pah" },
+        "de": { "text": "Gefahr! Gehen Sie nicht dorthin.", "phonetic": "geh-FAR! GAY-en zee nikht dort-HIN" },
+        "pt": { "text": "Perigo! Não vá lá.", "phonetic": "peh-REE-goo! nowm vah lah" },
+        "it": { "text": "Pericolo! Non andare lì.", "phonetic": "peh-REE-koh-loh! nohn ahn-DAH-reh lee" },
+        "ru": { "text": "Опасно! Не ходите туда.", "phonetic": "ah-PAHS-nuh! nyeh khah-DEE-tyeh too-DAH" },
+        "ar": { "text": "خطر! لا تذهب إلى هناك.", "phonetic": "KHA-tar! laa TADH-hab ee-laa hu-NAAK" },
+        "zh": { "text": "危险！不要去那里。", "phonetic": "wēi-xiǎn! bù-yào qù nà-lǐ" },
+        "ja": { "text": "危険です！そこに行かないでください。", "phonetic": "ki-ken de-su! so-ko ni i-ka-na-i de ku-da-sa-i" }
+      }
+    },
+    {
+      "category": "Safety & Shelter",
+      "en": "There is a fire or gas leak here. Evacuate now!",
+      "translations": {
+        "es": { "text": "¡Hay un incendio o fuga de gas aquí! ¡Evacúen ahora!", "phonetic": "eye oon een-SEHN-dyoh oh FOO-gah deh gahs ah-KEE! eh-bah-KOO-ehn ah-OH-rah" },
+        "fr": { "text": "Il y a un incendie ou une fuite de gaz ici ! Évacuez maintenant !", "phonetic": "eel ee ah un an-sahn-DEE oo oon fweet duh gahz ee-SEE! ay-vah-kway mant-NAHN" },
+        "de": { "text": "Hier ist ein Feuer oder ein Gasleck! Sofort evakuieren!", "phonetic": "heer ist eye-n FOY-er OH-der eye-n GAHS-lek! zoh-FORT eh-vah-koo-EE-ren" },
+        "pt": { "text": "Há um incêndio ou vazamento de gás aqui! Evacuem agora!", "phonetic": "ah oom een-SEHN-jee-oo ow vah-zah-MEHN-too jee gahs ah-KEE! eh-vah-KOO-ehm ah-GOH-rah" },
+        "it": { "text": "C'è un incendio o una fuga di gas qui! Evacuate subito!", "phonetic": "cheh oon een-CHEHN-dyoh oh OO-nah FOO-gah dee gahs kwee! eh-vah-KWAH-teh SOO-bee-toh" },
+        "ru": { "text": "Здесь пожар или утечка газа! Срочно эвакуируйтесь!", "phonetic": "zdyehs pah-ZHAR EE-lee oo-TYEHCH-kuh GAH-zuh! SROCH-nuh eh-vah-koo-EE-rooy-tyehs" },
+        "ar": { "text": "يوجد حريق أو تسرب غاز هنا! أخلوا المكان فوراً!", "phonetic": "YOO-jad ha-REEQ aw ta-SAR-rub ghaaz hu-NAA! AKH-loo al-ma-KAAN FOW-ran" },
+        "zh": { "text": "这里有火灾或煤气泄漏！立刻撤离！", "phonetic": "zhè-lǐ yǒu huǒ-zāi huò méi-qì xiè-lòu! lì-kè chè-lí" },
+        "ja": { "text": "ここで火事かガス漏れがあります！今すぐ避難してください！", "phonetic": "ko-ko de ka-ji ka ga-su mo-re ga a-ri-ma-su! i-ma su-gu hi-nan shi-te ku-da-sa-i" }
+      }
+    },
+    {
+      "category": "Safety & Shelter",
+      "en": "Can we shelter here tonight? We have children.",
+      "translations": {
+        "es": { "text": "¿Podemos refugiarnos aquí esta noche? Tenemos niños.", "phonetic": "poh-DEH-mohs reh-foo-HYAHR-nohs ah-KEE EHS-tah NOH-cheh? teh-NEH-mohs NEE-nyohs" },
+        "fr": { "text": "Pouvons-nous nous abriter ici ce soir ? Nous avons des enfants.", "phonetic": "poo-vohn-NOO noo zah-bree-TAY ee-SEE suh swar? noo zah-VOHN day zahn-FAHN" },
+        "de": { "text": "Können wir heute Nacht hier Schutz suchen? Wir haben Kinder.", "phonetic": "KUR-nen veer HOY-teh nahkht heer shoots ZOO-khen? veer HAH-ben KIN-der" },
+        "pt": { "text": "Podemos nos abrigar aqui esta noite? Temos crianças.", "phonetic": "poh-DEH-moos noos ah-bree-GAHR ah-KEE EHS-tah NOY-chee? TEH-moos kree-AHN-sahs" },
+        "it": { "text": "Possiamo ripararci qui stanotte? Abbiamo bambini.", "phonetic": "pohs-SYAH-moh ree-pah-RAHR-chee kwee stah-NOHT-teh? ahb-BYAH-moh bahm-BEE-nee" },
+        "ru": { "text": "Можно нам переночевать здесь в безопасности? У нас дети.", "phonetic": "MOHZH-nuh nahm pyeh-ryeh-nah-cheh-VAHT zdyehs v byeh-zuh-PAHS-nuhs-tee? oo nahs DYEH-tee" },
+        "ar": { "text": "هل يمكننا الاحتماء هنا الليلة؟ معنا أطفال.", "phonetic": "hal yum-KI-nu-naa al-ih-ti-MAA hu-NAA al-LAY-lah? MA-a-naa at-FAAL" },
+        "zh": { "text": "我们今晚能在这里避难吗？我们带着孩子。", "phonetic": "wǒ-men jīn-wǎn néng zài zhè-lǐ bì-nàn ma? wǒ-men dài-zhe hái-zi" },
+        "ja": { "text": "今夜ここに避難できますか？子どもがいます。", "phonetic": "kon-ya ko-ko ni hi-nan de-ki-ma-su ka? ko-do-mo ga i-ma-su" }
+      }
+    },
+    {
+      "category": "Navigation & Comms",
+      "en": "Which way is North / the nearest town?",
+      "translations": {
+        "es": { "text": "¿Hacia dónde está el norte / el pueblo más cercano?", "phonetic": "AH-syah DOHN-deh ehs-TAH ehl NOHR-teh / ehl PWEH-bloh mahs sehr-KAH-noh" },
+        "fr": { "text": "Où est le nord / la ville la plus proche ?", "phonetic": "oo eh luh nohr / lah veel lah ploo prohsh" },
+        "de": { "text": "Wo ist Norden / die nächste Stadt?", "phonetic": "voh ist NOHR-den / dee NEKHS-teh shtaht" },
+        "pt": { "text": "Para que lado fica o norte / a cidade mais próxima?", "phonetic": "PAH-rah keh LAH-doo FEE-kah oo NOHR-chee / ah see-DAH-jee my-ees PROH-see-mah" },
+        "it": { "text": "Dov'è il nord / la città più vicina?", "phonetic": "doh-VEH eel nohrd / lah cheet-TAH pyoo vee-CHEE-nah" },
+        "ru": { "text": "Где север / ближайший город?", "phonetic": "gdyeh SYEH-vyehr / blee-ZHYE-sheey GOH-ruht" },
+        "ar": { "text": "أين الشمال / أقرب مدينة؟", "phonetic": "AY-na ash-sha-MAAL / AQ-rab ma-DEE-nah" },
+        "zh": { "text": "北方/最近的城镇在哪个方向？", "phonetic": "běi-fāng / zuì-jìn de chéng-zhèn zài nǎ-ge fāng-xiàng" },
+        "ja": { "text": "北／一番近い町はどちらですか？", "phonetic": "ki-ta / i-chi-ban chi-ka-i ma-chi wa do-chi-ra de-su ka" }
+      }
+    },
+    {
+      "category": "Navigation & Comms",
+      "en": "Do you have a radio or working phone?",
+      "translations": {
+        "es": { "text": "¿Tiene una radio o un teléfono que funcione?", "phonetic": "TYEH-neh OO-nah RAH-dyoh oh oon teh-LEH-foh-noh keh foon-SYOH-neh" },
+        "fr": { "text": "Avez-vous une radio ou un téléphone qui fonctionne ?", "phonetic": "ah-vay-VOO oon rah-DYOH oo un tay-lay-FOHN kee fohnk-SYOHN" },
+        "de": { "text": "Haben Sie ein Radio oder ein funktionierendes Telefon?", "phonetic": "HAH-ben zee eye-n RAH-dyoh OH-der eye-n foonk-tsyoh-NEE-ren-des teh-leh-FOHN" },
+        "pt": { "text": "Você tem um rádio ou telefone funcionando?", "phonetic": "voh-SEH tehm oom HAH-jee-oo ow teh-leh-FOH-nee foon-syoh-NAHN-doo" },
+        "it": { "text": "Ha una radio o un telefono funzionante?", "phonetic": "ah OO-nah RAH-dyoh oh oon teh-LEH-foh-noh foon-tsyoh-NAHN-teh" },
+        "ru": { "text": "У вас есть радио или работающий телефон?", "phonetic": "oo vahs yest RAH-dee-oh EE-lee rah-BOH-tuh-yoo-shcheey tyeh-lyeh-FOHN" },
+        "ar": { "text": "هل لديك راديو أو هاتف يعمل؟", "phonetic": "hal la-DAY-ka RAA-dyoo aw HAA-tif YA-mal" },
+        "zh": { "text": "你有收音机或能用的电话吗？", "phonetic": "nǐ yǒu shōu-yīn-jī huò néng yòng de diàn-huà ma" },
+        "ja": { "text": "ラジオか使える電話はありますか？", "phonetic": "ra-ji-o ka tsu-ka-e-ru den-wa wa a-ri-ma-su ka" }
+      }
+    },
+    {
+      "category": "Navigation & Comms",
+      "en": "We are friendly and only need help.",
+      "translations": {
+        "es": { "text": "Somos amigables y solo necesitamos ayuda.", "phonetic": "SOH-mohs ah-mee-GAH-blehs ee SOH-loh neh-seh-see-TAH-mohs ah-YOO-dah" },
+        "fr": { "text": "Nous sommes amicaux et avons juste besoin d'aide.", "phonetic": "noo sohm ah-mee-KOH ay ah-VOHN zhoost buh-ZWAN dehd" },
+        "de": { "text": "Wir sind friedlich und brauchen nur Hilfe.", "phonetic": "veer zint FREED-likh oont BROW-khen noor HIL-feh" },
+        "pt": { "text": "Somos amigáveis e só precisamos de ajuda.", "phonetic": "SOH-moos ah-mee-GAH-vehs ee soh preh-see-ZAH-moos jee ah-ZHOO-dah" },
+        "it": { "text": "Siamo amichevoli e abbiamo solo bisogno di aiuto.", "phonetic": "SYAH-moh ah-mee-KEH-voh-lee eh ahb-BYAH-moh SOH-loh bee-ZOH-nyoh dee ah-YOO-toh" },
+        "ru": { "text": "Мы настроены дружелюбно, нам просто нужна помощь.", "phonetic": "my nah-STROY-eh-ny droo-zheh-LYOOB-nuh nahm PROHS-tuh noozh-NAH POH-mushch" },
+        "ar": { "text": "نحن مسالمون ونحتاج فقط إلى المساعدة.", "phonetic": "NAH-nu mu-saa-li-MOON wa nah-TAAJ fa-QAT ee-laa al-mu-SAA-a-dah" },
+        "zh": { "text": "我们很友好，只需要帮助。", "phonetic": "wǒ-men hěn yǒu-hǎo, zhǐ xū-yào bāng-zhù" },
+        "ja": { "text": "敵意はありません。助けが必要なだけです。", "phonetic": "te-ki-i wa a-ri-ma-sen. ta-su-ke ga hi-tsu-yō na da-ke de-su" }
+      }
+    },
+    {
+      "category": "Navigation & Comms",
+      "en": "Is the road or bridge open ahead?",
+      "translations": {
+        "es": { "text": "¿Está abierta la carretera o el puente más adelante?", "phonetic": "ehs-TAH ah-BYEHR-tah lah kah-reh-TEH-rah oh ehl PWEHN-teh mahs ah-deh-LAHN-teh" },
+        "fr": { "text": "La route ou le pont devant est-il ouvert ?", "phonetic": "lah root oo luh pohn duh-VAHN eh-teel oo-VEHR" },
+        "de": { "text": "Ist die Straße oder Brücke voraus frei?", "phonetic": "ist dee SHTRAH-seh OH-der BROO-keh foh-ROWS fry" },
+        "pt": { "text": "A estrada ou a ponte à frente está aberta?", "phonetic": "ah ehs-TRAH-dah ow ah POHN-chee ah FREHN-chee ehs-TAH ah-BEHR-tah" },
+        "it": { "text": "La strada o il ponte più avanti è aperto?", "phonetic": "lah STRAH-dah oh eel POHN-teh pyoo ah-VAHN-tee eh ah-PEHR-toh" },
+        "ru": { "text": "Дорога или мост впереди открыты?", "phonetic": "dah-ROH-guh EE-lee mohst fpyeh-ryeh-DEE aht-KRY-ty" },
+        "ar": { "text": "هل الطريق أو الجسر أمامنا مفتوح؟", "phonetic": "hal at-ta-REEQ aw al-JISR a-MAA-ma-naa maf-TOOH" },
+        "zh": { "text": "前面的路或桥畅通吗？", "phonetic": "qián-miàn de lù huò qiáo chàng-tōng ma" },
+        "ja": { "text": "この先の道路や橋は通れますか？", "phonetic": "ko-no sa-ki no dō-ro ya ha-shi wa tō-re-ma-su ka" }
+      }
+    },
+    {
+      "category": "Navigation & Comms",
+      "en": "Please draw a map or point in the right direction.",
+      "translations": {
+        "es": { "text": "Por favor, dibuje un mapa o señale la dirección.", "phonetic": "pohr fah-BOHR, dee-BOO-heh oon MAH-pah oh seh-NYAH-leh lah dee-rehk-SYOHN" },
+        "fr": { "text": "S'il vous plaît, dessinez une carte ou montrez la direction.", "phonetic": "seel voo pleh, deh-see-NAY oon kahrt oo mohn-TRAY lah dee-rehk-SYOHN" },
+        "de": { "text": "Bitte zeichnen Sie eine Karte oder zeigen Sie die Richtung.", "phonetic": "BI-teh TSYE-khnen zee EYE-neh KAHR-teh OH-der TSYE-gen zee dee RIKH-toong" },
+        "pt": { "text": "Por favor, desenhe um mapa ou aponte a direção.", "phonetic": "pohr fah-VOHR, deh-ZEH-nyee oom MAH-pah ow ah-POHN-chee ah jee-reh-SOWM" },
+        "it": { "text": "Per favore, disegni una mappa o indichi la direzione.", "phonetic": "pehr fah-VOH-reh, dee-ZEH-nyee OO-nah MAHP-pah oh een-DEE-kee lah dee-reh-TSYOH-neh" },
+        "ru": { "text": "Пожалуйста, нарисуйте карту или покажите направление.", "phonetic": "pah-ZHAHL-stuh, nah-ree-SOOY-tyeh KAR-too EE-lee pah-kah-ZHEE-tyeh nah-prahv-LYEH-nee-yeh" },
+        "ar": { "text": "من فضلك ارسم خريطة أو أشر إلى الاتجاه الصحيح.", "phonetic": "min FAD-lik UR-sum kha-REE-tah aw A-shir ee-laa al-it-ti-JAAH as-sa-HEEH" },
+        "zh": { "text": "请画一张地图或指出正确方向。", "phonetic": "qǐng huà yī-zhāng dì-tú huò zhǐ-chū zhèng-què fāng-xiàng" },
+        "ja": { "text": "地図を描くか正しい方向を指差してください。", "phonetic": "chi-zu o ka-ku ka ta-da-shi-i hō-kō o yu-bi-sa-shi-te ku-da-sa-i" }
+      }
+    },
+    {
+      "category": "Household & Repair",
+      "en": "Where is the main water or gas shutoff valve?",
+      "translations": {
+        "es": { "text": "¿Dónde está la llave principal de agua o gas?", "phonetic": "DOHN-deh ehs-TAH lah YAH-beh preen-see-PAHL deh AH-gwah oh gahs" },
+        "fr": { "text": "Où est la vanne principale d'arrêt d'eau ou de gaz ?", "phonetic": "oo eh lah vahn pran-see-PAHL dah-REH doh oo duh gahz" },
+        "de": { "text": "Wo ist der Hauptabsperrhahn für Wasser oder Gas?", "phonetic": "voh ist dehr HOWPT-ahp-shpehr-hahn foor VAH-ser OH-der gahs" },
+        "pt": { "text": "Onde fica o registro principal de água ou gás?", "phonetic": "OHN-jee FEE-kah oo heh-ZHEES-troo preen-see-PAHL jee AH-gwah ow gahs" },
+        "it": { "text": "Dov'è la valvola principale dell'acqua o del gas?", "phonetic": "doh-VEH lah VAHL-voh-lah preen-chee-PAH-leh dehl-AHK-wah oh dehl gahs" },
+        "ru": { "text": "Где главный вентиль перекрытия воды или газа?", "phonetic": "gdyeh GLAHV-nyy VYEHN-teel pyeh-ryeh-KRY-tee-yuh vah-DY EE-lee GAH-zuh" },
+        "ar": { "text": "أين صمام إغلاق الماء أو الغاز الرئيسي؟", "phonetic": "AY-na si-MAAM igh-LAAQ al-MAA aw al-GHAAZ ar-ra-EE-see" },
+        "zh": { "text": "总水阀或燃气总开关在哪里？", "phonetic": "zǒng shuǐ-fá huò rán-qì zǒng kāi-guān zài nǎ-lǐ" },
+        "ja": { "text": "水道やガスの元栓はどこですか？", "phonetic": "su-i-dō ya ga-su no mo-to-sen wa do-ko de-su ka" }
+      }
+    },
+    {
+      "category": "Household & Repair",
+      "en": "The power is out. Do you have fuel, batteries, or a generator?",
+      "translations": {
+        "es": { "text": "No hay electricidad. ¿Tiene combustible, baterías o un generador?", "phonetic": "noh eye eh-lehk-tree-see-DAHD. TYEH-neh kohm-boos-TEE-bleh, bah-teh-REE-ahs oh oon heh-neh-rah-DOHR" },
+        "fr": { "text": "Il n'y a plus d'électricité. Avez-vous du carburant, des piles ou un générateur ?", "phonetic": "eel nee ah ploo day-lehk-tree-see-TAY. ah-vay-VOO doo kahr-boo-RAHN, day peel oo un zhay-nay-rah-TUR" },
+        "de": { "text": "Der Strom ist weg. Haben Sie Kraftstoff, Batterien oder einen Generator?", "phonetic": "dehr shtrohm ist vek. HAH-ben zee KRAHFT-shtohf, bah-teh-REE-en OH-der EYE-nen geh-neh-RAH-tor" },
+        "pt": { "text": "A energia acabou. Você tem combustível, baterias ou gerador?", "phonetic": "ah eh-nehr-ZHEE-ah ah-kah-BOH. voh-SEH tehm kohm-boos-CHEE-vew, bah-teh-REE-ahs ow zheh-rah-DOHR" },
+        "it": { "text": "Manca la corrente. Ha carburante, batterie o un generatore?", "phonetic": "MAHN-kah lah kohr-REHN-teh. ah kahr-boo-RAHN-teh, baht-teh-REE-eh oh oon jeh-neh-rah-TOH-reh" },
+        "ru": { "text": "Нет электричества. У вас есть топливо, батарейки или генератор?", "phonetic": "nyeht eh-lyehk-TREE-chyeh-stvuh. oo vahs yest TOH-plee-vuh, bah-tah-RYEY-kee EE-lee gyeh-nyeh-RAH-tuhr" },
+        "ar": { "text": "انقطعت الكهرباء. هل لديك وقود أو بطاريات أو مولد؟", "phonetic": "in-QA-ta-at al-kah-ra-BAA. hal la-DAY-ka wa-QOOD aw bat-taa-ree-YAAT aw mu-WAL-lid" },
+        "zh": { "text": "停电了。你有燃料、电池或发电机吗？", "phonetic": "tíng-diàn le. nǐ yǒu rán-liào, diàn-chí huò fā-diàn-jī ma" },
+        "ja": { "text": "停電しています。燃料、電池、または発電機はありますか？", "phonetic": "tei-den shi-te i-ma-su. nen-ryō, den-chi, ma-ta wa ha-tsu-den-ki wa a-ri-ma-su ka" }
+      }
+    },
+    {
+      "category": "Household & Repair",
+      "en": "Do you have tools, rope, or a flashlight?",
+      "translations": {
+        "es": { "text": "¿Tiene herramientas, cuerda o una linterna?", "phonetic": "TYEH-neh eh-rah-MYEHN-tahs, KWEHR-dah oh OO-nah leen-TEHR-nah" },
+        "fr": { "text": "Avez-vous des outils, de la corde ou une lampe de poche ?", "phonetic": "ah-vay-VOO day zoo-TEE, duh lah kohrd oo oon lahmp duh pohsh" },
+        "de": { "text": "Haben Sie Werkzeug, ein Seil oder eine Taschenlampe?", "phonetic": "HAH-ben zee VEHRK-tsoyk, eye-n zyle OH-der EYE-neh TAH-shen-lahm-peh" },
+        "pt": { "text": "Você tem ferramentas, corda ou uma lanterna?", "phonetic": "voh-SEH tehm feh-rah-MEHN-tahs, KOHR-dah ow OO-mah lahn-TEHR-nah" },
+        "it": { "text": "Ha attrezzi, una corda o una torcia?", "phonetic": "ah aht-TREHT-tsee, OO-nah KOHR-dah oh OO-nah TOHR-chah" },
+        "ru": { "text": "У вас есть инструменты, верёвка или фонарик?", "phonetic": "oo vahs yest een-stroo-MYEHN-ty, vyeh-RYOHF-kuh EE-lee fah-NAH-reek" },
+        "ar": { "text": "هل لديك أدوات أو حبل أو مصباح يدوي؟", "phonetic": "hal la-DAY-ka a-da-WAAT aw HABL aw mis-BAAH ya-da-WEE" },
+        "zh": { "text": "你有工具、绳子或手电筒吗？", "phonetic": "nǐ yǒu gōng-jù, shéng-zi huò shǒu-diàn-tǒng ma" },
+        "ja": { "text": "工具、ロープ、または懐中電灯はありますか？", "phonetic": "kō-gu, rō-pu, ma-ta wa kai-chū-den-tō wa a-ri-ma-su ka" }
+      }
+    }
+  ],
+  "words": [
+    { "category": "Essentials", "en": "water", "es": "agua", "fr": "eau", "de": "Wasser", "pt": "água", "it": "acqua", "ru": "вода (voda)", "ar": "ماء (maa)", "zh": "水 (shuǐ)", "ja": "水 (mizu)" },
+    { "category": "Essentials", "en": "food", "es": "comida", "fr": "nourriture", "de": "Essen", "pt": "comida", "it": "cibo", "ru": "еда (yeda)", "ar": "طعام (ta'am)", "zh": "食物 (shíwù)", "ja": "食べ物 (tabemono)" },
+    { "category": "Medical", "en": "doctor", "es": "médico", "fr": "médecin", "de": "Arzt", "pt": "médico", "it": "medico", "ru": "врач (vrach)", "ar": "طبيب (tabib)", "zh": "医生 (yīshēng)", "ja": "医者 (isha)" },
+    { "category": "Medical", "en": "hospital", "es": "hospital", "fr": "hôpital", "de": "Krankenhaus", "pt": "hospital", "it": "ospedale", "ru": "больница (bolnitsa)", "ar": "مستشفى (mustashfa)", "zh": "医院 (yīyuàn)", "ja": "病院 (byōin)" },
+    { "category": "Medical", "en": "medicine", "es": "medicina", "fr": "médicament", "de": "Medizin", "pt": "remédio", "it": "medicina", "ru": "лекарство (lekarstvo)", "ar": "دواء (dawa)", "zh": "药 (yào)", "ja": "薬 (kusuri)" },
+    { "category": "Essentials", "en": "fire", "es": "fuego", "fr": "feu", "de": "Feuer", "pt": "fogo", "it": "fuoco", "ru": "огонь (ogon)", "ar": "نار (nar)", "zh": "火 (huǒ)", "ja": "火 (hi)" },
+    { "category": "Essentials", "en": "shelter", "es": "refugio", "fr": "abri", "de": "Schutzraum", "pt": "abrigo", "it": "rifugio", "ru": "убежище (ubezhishche)", "ar": "ملجأ (malja)", "zh": "避难所 (bìnànsuǒ)", "ja": "避難所 (hinanjo)" },
+    { "category": "Essentials", "en": "danger", "es": "peligro", "fr": "danger", "de": "Gefahr", "pt": "perigo", "it": "pericolo", "ru": "опасность (opasnost)", "ar": "خطر (khatar)", "zh": "危险 (wēixiǎn)", "ja": "危険 (kiken)" },
+    { "category": "Essentials", "en": "safe", "es": "seguro", "fr": "sûr", "de": "sicher", "pt": "seguro", "it": "sicuro", "ru": "безопасно (bezopasno)", "ar": "آمن (amin)", "zh": "安全 (ānquán)", "ja": "安全 (anzen)" },
+    { "category": "Essentials", "en": "help", "es": "ayuda", "fr": "aide", "de": "Hilfe", "pt": "ajuda", "it": "aiuto", "ru": "помощь (pomoshch)", "ar": "مساعدة (musa'ada)", "zh": "帮助 (bāngzhù)", "ja": "助け (tasuke)" },
+    { "category": "Directions", "en": "north", "es": "norte", "fr": "nord", "de": "Norden", "pt": "norte", "it": "nord", "ru": "север (sever)", "ar": "شمال (shamal)", "zh": "北 (běi)", "ja": "北 (kita)" },
+    { "category": "Directions", "en": "south", "es": "sur", "fr": "sud", "de": "Süden", "pt": "sul", "it": "sud", "ru": "юг (yug)", "ar": "جنوب (janub)", "zh": "南 (nán)", "ja": "南 (minami)" },
+    { "category": "Directions", "en": "east", "es": "este", "fr": "est", "de": "Osten", "pt": "leste", "it": "est", "ru": "восток (vostok)", "ar": "شرق (sharq)", "zh": "东 (dōng)", "ja": "東 (higashi)" },
+    { "category": "Directions", "en": "west", "es": "oeste", "fr": "ouest", "de": "Westen", "pt": "oeste", "it": "ovest", "ru": "запад (zapad)", "ar": "غرب (gharb)", "zh": "西 (xī)", "ja": "西 (nishi)" },
+    { "category": "Directions", "en": "left", "es": "izquierda", "fr": "gauche", "de": "links", "pt": "esquerda", "it": "sinistra", "ru": "налево (nalevo)", "ar": "يسار (yasar)", "zh": "左 (zuǒ)", "ja": "左 (hidari)" },
+    { "category": "Directions", "en": "right", "es": "derecha", "fr": "droite", "de": "rechts", "pt": "direita", "it": "destra", "ru": "направо (napravo)", "ar": "يمين (yamin)", "zh": "右 (yòu)", "ja": "右 (migi)" },
+    { "category": "Directions", "en": "straight", "es": "recto", "fr": "tout droit", "de": "geradeaus", "pt": "reto", "it": "dritto", "ru": "прямо (pryamo)", "ar": "مستقيم (mustaqim)", "zh": "直走 (zhízǒu)", "ja": "まっすぐ (massugu)" },
+    { "category": "Directions", "en": "stop", "es": "alto / parar", "fr": "stop / arrêter", "de": "stopp / halt", "pt": "pare", "it": "ferma / stop", "ru": "стоп (stop)", "ar": "توقف (tawaqqaf)", "zh": "停 (tíng)", "ja": "止まれ (tomare)" },
+    { "category": "Directions", "en": "near", "es": "cerca", "fr": "proche", "de": "nah", "pt": "perto", "it": "vicino", "ru": "близко (blizko)", "ar": "قريب (qarib)", "zh": "近 (jìn)", "ja": "近い (chikai)" },
+    { "category": "Directions", "en": "far", "es": "lejos", "fr": "loin", "de": "weit", "pt": "longe", "it": "lontano", "ru": "далеко (daleko)", "ar": "بعيد (ba'id)", "zh": "远 (yuǎn)", "ja": "遠い (tōi)" },
+    { "category": "Directions", "en": "road", "es": "camino / carretera", "fr": "route", "de": "Straße", "pt": "estrada", "it": "strada", "ru": "дорога (doroga)", "ar": "طريق (tariq)", "zh": "路 (lù)", "ja": "道 (michi)" },
+    { "category": "Directions", "en": "bridge", "es": "puente", "fr": "pont", "de": "Brücke", "pt": "ponte", "it": "ponte", "ru": "мост (most)", "ar": "جسر (jisr)", "zh": "桥 (qiáo)", "ja": "橋 (hashi)" },
+    { "category": "Directions", "en": "river", "es": "río", "fr": "rivière", "de": "Fluss", "pt": "rio", "it": "fiume", "ru": "река (reka)", "ar": "نهر (nahr)", "zh": "河 (hé)", "ja": "川 (kawa)" },
+    { "category": "Tools & Power", "en": "electricity", "es": "electricidad", "fr": "électricité", "de": "Strom", "pt": "eletricidade", "it": "elettricità", "ru": "электричество (elektrichestvo)", "ar": "كهرباء (kahraba)", "zh": "电 (diàn)", "ja": "電気 (denki)" },
+    { "category": "Tools & Power", "en": "fuel", "es": "combustible", "fr": "carburant", "de": "Kraftstoff", "pt": "combustível", "it": "carburante", "ru": "топливо (toplivo)", "ar": "وقود (waqud)", "zh": "燃料 (ránliào)", "ja": "燃料 (nenryō)" },
+    { "category": "Tools & Power", "en": "radio", "es": "radio", "fr": "radio", "de": "Radio", "pt": "rádio", "it": "radio", "ru": "радио (radio)", "ar": "راديو (radyu)", "zh": "收音机 (shōuyīnjī)", "ja": "ラジオ (rajio)" },
+    { "category": "Tools & Power", "en": "battery", "es": "batería", "fr": "batterie", "de": "Batterie", "pt": "bateria", "it": "batteria", "ru": "батарея (batareya)", "ar": "بطارية (battariya)", "zh": "电池 (diànchí)", "ja": "電池 (denchi)" },
+    { "category": "Tools & Power", "en": "knife", "es": "cuchillo", "fr": "couteau", "de": "Messer", "pt": "faca", "it": "coltello", "ru": "нож (nozh)", "ar": "سكين (sikkin)", "zh": "刀 (dāo)", "ja": "ナイフ (naifu)" },
+    { "category": "Tools & Power", "en": "rope", "es": "cuerda", "fr": "corde", "de": "Seil", "pt": "corda", "it": "corda", "ru": "верёвка (veryovka)", "ar": "حبل (habl)", "zh": "绳子 (shéngzi)", "ja": "ロープ (rōpu)" },
+    { "category": "Tools & Power", "en": "flashlight", "es": "linterna", "fr": "lampe de poche", "de": "Taschenlampe", "pt": "lanterna", "it": "torcia", "ru": "фонарик (fonarik)", "ar": "مصباح يدوي (misbah)", "zh": "手电筒 (shǒudiàntǒng)", "ja": "懐中電灯 (kaichūdentō)" },
+    { "category": "Tools & Power", "en": "blanket", "es": "manta", "fr": "couverture", "de": "Decke", "pt": "cobertor", "it": "coperta", "ru": "одеяло (odeyalo)", "ar": "بطانية (battaniya)", "zh": "毯子 (tǎnzi)", "ja": "毛布 (mōfu)" },
+    { "category": "Tools & Power", "en": "soap", "es": "jabón", "fr": "savon", "de": "Seife", "pt": "sabão", "it": "sapone", "ru": "мыло (mylo)", "ar": "صابون (sabun)", "zh": "肥皂 (féizào)", "ja": "石鹸 (sekken)" },
+    { "category": "Tools & Power", "en": "bleach", "es": "lejía / cloro", "fr": "eau de Javel", "de": "Bleichmittel", "pt": "água sanitária", "it": "candeggina", "ru": "отбеливатель (otbelivatel)", "ar": "مبيض / كلور (klor)", "zh": "漂白水 (piǎobáishuǐ)", "ja": "漂白剤 (hyōhakuzai)" },
+    { "category": "Tools & Power", "en": "matches / lighter", "es": "fósforos / encendedor", "fr": "allumettes / briquet", "de": "Streichhölzer / Feuerzeug", "pt": "fósforos / isqueiro", "it": "fiammiferi / accendino", "ru": "спички / зажигалка (spichki)", "ar": "كبريت / ولاعة (kibrit)", "zh": "火柴/打火机 (huǒchái)", "ja": "マッチ・ライター (matchi)" },
+    { "category": "Tools & Power", "en": "wrench", "es": "llave inglesa", "fr": "clé", "de": "Schraubenschlüssel", "pt": "chave inglesa", "it": "chiave inglese", "ru": "гаечный ключ (klyuch)", "ar": "مفتاح ربط (miftah)", "zh": "扳手 (bānshǒu)", "ja": "レンチ (renchi)" },
+    { "category": "Tools & Power", "en": "hammer", "es": "martillo", "fr": "marteau", "de": "Hammer", "pt": "martelo", "it": "martello", "ru": "молоток (molotok)", "ar": "مطرقة (mitraqa)", "zh": "锤子 (chuízi)", "ja": "ハンマー (hanmā)" },
+    { "category": "Tools & Power", "en": "compass", "es": "brújula", "fr": "boussole", "de": "Kompass", "pt": "bússola", "it": "bussola", "ru": "компас (kompas)", "ar": "بوصلة (busala)", "zh": "指南针 (zhǐnánzhēn)", "ja": "コンパス (konpasu)" },
+    { "category": "Medical", "en": "bandage", "es": "vendaje", "fr": "bandage", "de": "Verband", "pt": "curativo", "it": "benda", "ru": "бинт (bint)", "ar": "ضمادة (dimada)", "zh": "绷带 (bēngdài)", "ja": "包帯 (hōtai)" },
+    { "category": "Medical", "en": "pain", "es": "dolor", "fr": "douleur", "de": "Schmerz", "pt": "dor", "it": "dolore", "ru": "боль (bol)", "ar": "ألم (alam)", "zh": "痛 (tòng)", "ja": "痛み (itami)" },
+    { "category": "Medical", "en": "fever", "es": "fiebre", "fr": "fièvre", "de": "Fieber", "pt": "febre", "it": "febbre", "ru": "жар (zhar)", "ar": "حمى (humma)", "zh": "发烧 (fāshāo)", "ja": "熱 (netsu)" },
+    { "category": "Medical", "en": "poison", "es": "veneno", "fr": "poison", "de": "Gift", "pt": "veneno", "it": "veleno", "ru": "яд (yad)", "ar": "سم (samm)", "zh": "毒 (dú)", "ja": "毒 (doku)" },
+    { "category": "Medical", "en": "blood", "es": "sangre", "fr": "sang", "de": "Blut", "pt": "sangue", "it": "sangue", "ru": "кровь (krov)", "ar": "دم (dam)", "zh": "血 (xuè)", "ja": "血 (chi)" },
+    { "category": "Medical", "en": "wound", "es": "herida", "fr": "plaie / blessure", "de": "Wunde", "pt": "ferida", "it": "ferita", "ru": "рана (rana)", "ar": "جرح (jurh)", "zh": "伤口 (shāngkǒu)", "ja": "傷 (kizu)" },
+    { "category": "Medical", "en": "burn", "es": "quemadura", "fr": "brûlure", "de": "Verbrennung", "pt": "queimadura", "it": "ustione", "ru": "ожог (ozhog)", "ar": "حرق (harq)", "zh": "烧伤 (shāoshāng)", "ja": "やけど (yakedo)" },
+    { "category": "Medical", "en": "broken", "es": "roto / fracturado", "fr": "cassé / fracturé", "de": "gebrochen", "pt": "quebrado", "it": "rotto / fratturato", "ru": "сломан (sloman)", "ar": "مكسور (maksur)", "zh": "折断 (zhéduàn)", "ja": "折れた (oreta)" },
+    { "category": "Medical", "en": "infection", "es": "infección", "fr": "infection", "de": "Infektion", "pt": "infecção", "it": "infezione", "ru": "инфекция (infektsiya)", "ar": "عدوى (adwa)", "zh": "感染 (gǎnrǎn)", "ja": "感染 (kansen)" },
+    { "category": "Medical", "en": "breathing", "es": "respiración", "fr": "respiration", "de": "Atmung", "pt": "respiração", "it": "respirazione", "ru": "дыхание (dykhaniye)", "ar": "تنفس (tanaffus)", "zh": "呼吸 (hūxī)", "ja": "呼吸 (kokyū)" },
+    { "category": "Medical", "en": "dizzy", "es": "mareado", "fr": "étourdi", "de": "schwindelig", "pt": "tonto", "it": "stordito", "ru": "головокружение (golovokruzheniye)", "ar": "دوار (duwar)", "zh": "头晕 (tóuyūn)", "ja": "めまい (memai)" },
+    { "category": "Medical", "en": "vomit", "es": "vómito", "fr": "vomissement", "de": "Erbrechen", "pt": "vômito", "it": "vomito", "ru": "рвота (rvota)", "ar": "قيء (qay)", "zh": "呕吐 (ǒutù)", "ja": "嘔吐 (ōto)" },
+    { "category": "Medical", "en": "diarrhea", "es": "diarrea", "fr": "diarrhée", "de": "Durchfall", "pt": "diarreia", "it": "diarrea", "ru": "диарея (diareya)", "ar": "إسهال (ishal)", "zh": "腹泻 (fùxiè)", "ja": "下痢 (geri)" },
+    { "category": "Medical", "en": "allergy", "es": "alergia", "fr": "allergie", "de": "Allergie", "pt": "alergia", "it": "allergia", "ru": "аллергия (allergiya)", "ar": "حساسية (hasasiya)", "zh": "过敏 (guòmǐn)", "ja": "アレルギー (arerugī)" },
+    { "category": "Body Parts", "en": "head", "es": "cabeza", "fr": "tête", "de": "Kopf", "pt": "cabeça", "it": "testa", "ru": "голова (golova)", "ar": "رأس (ra's)", "zh": "头 (tóu)", "ja": "頭 (atama)" },
+    { "category": "Body Parts", "en": "chest", "es": "pecho", "fr": "poitrine", "de": "Brust", "pt": "peito", "it": "petto", "ru": "грудь (grud)", "ar": "صدر (sadr)", "zh": "胸 (xiōng)", "ja": "胸 (mune)" },
+    { "category": "Body Parts", "en": "stomach", "es": "estómago", "fr": "estomac", "de": "Bauch / Magen", "pt": "estômago", "it": "stomaco", "ru": "живот (zhivot)", "ar": "معدة / بطن (batn)", "zh": "胃/肚子 (dùzi)", "ja": "お腹 (onaka)" },
+    { "category": "Body Parts", "en": "arm", "es": "brazo", "fr": "bras", "de": "Arm", "pt": "braço", "it": "braccio", "ru": "рука (ruka)", "ar": "ذراع (dhira)", "zh": "手臂 (shǒubì)", "ja": "腕 (ude)" },
+    { "category": "Body Parts", "en": "leg", "es": "pierna", "fr": "jambe", "de": "Bein", "pt": "perna", "it": "gamba", "ru": "нога (noga)", "ar": "ساق (saq)", "zh": "腿 (tuǐ)", "ja": "脚 (ashi)" },
+    { "category": "Body Parts", "en": "hand", "es": "mano", "fr": "main", "de": "Hand", "pt": "mão", "it": "mano", "ru": "кисть (kist)", "ar": "يد (yad)", "zh": "手 (shǒu)", "ja": "手 (te)" },
+    { "category": "Body Parts", "en": "foot", "es": "pie", "fr": "pied", "de": "Fuß", "pt": "pé", "it": "piede", "ru": "ступня (stupnya)", "ar": "قدم (qadam)", "zh": "脚 (jiǎo)", "ja": "足 (ashi)" },
+    { "category": "Body Parts", "en": "back", "es": "espalda", "fr": "dos", "de": "Rücken", "pt": "costas", "it": "schiena", "ru": "спина (spina)", "ar": "ظهر (zahr)", "zh": "背 (bèi)", "ja": "背中 (senaka)" },
+    { "category": "Body Parts", "en": "neck", "es": "cuello", "fr": "cou", "de": "Hals / Nacken", "pt": "pescoço", "it": "collo", "ru": "шея (sheya)", "ar": "رقبة (raqaba)", "zh": "脖子 (bózi)", "ja": "首 (kubi)" },
+    { "category": "Body Parts", "en": "eye", "es": "ojo", "fr": "œil", "de": "Auge", "pt": "olho", "it": "occhio", "ru": "глаз (glaz)", "ar": "عين (ayn)", "zh": "眼睛 (yǎnjīng)", "ja": "目 (me)" },
+    { "category": "Body Parts", "en": "throat", "es": "garganta", "fr": "gorge", "de": "Hals / Rachen", "pt": "garganta", "it": "gola", "ru": "горло (gorlo)", "ar": "حلق (halq)", "zh": "喉咙 (hóulóng)", "ja": "のど (nodo)" },
+    { "category": "Body Parts", "en": "heart", "es": "corazón", "fr": "cœur", "de": "Herz", "pt": "coração", "it": "cuore", "ru": "сердце (serdtse)", "ar": "قلب (qalb)", "zh": "心脏 (xīnzàng)", "ja": "心臓 (shinzō)" },
+    { "category": "Numbers", "en": "one (1)", "es": "uno", "fr": "un", "de": "eins", "pt": "um", "it": "uno", "ru": "один (odin)", "ar": "واحد (wahid)", "zh": "一 (yī)", "ja": "一 (ichi)" },
+    { "category": "Numbers", "en": "two (2)", "es": "dos", "fr": "deux", "de": "zwei", "pt": "dois", "it": "due", "ru": "два (dva)", "ar": "اثنان (ithnan)", "zh": "二 (èr)", "ja": "二 (ni)" },
+    { "category": "Numbers", "en": "three (3)", "es": "tres", "fr": "trois", "de": "drei", "pt": "três", "it": "tre", "ru": "три (tri)", "ar": "ثلاثة (thalatha)", "zh": "三 (sān)", "ja": "三 (san)" },
+    { "category": "Numbers", "en": "four (4)", "es": "cuatro", "fr": "quatre", "de": "vier", "pt": "quatro", "it": "quattro", "ru": "четыре (chetyre)", "ar": "أربعة (arba'a)", "zh": "四 (sì)", "ja": "四 (yon)" },
+    { "category": "Numbers", "en": "five (5)", "es": "cinco", "fr": "cinq", "de": "fünf", "pt": "cinco", "it": "cinque", "ru": "пять (pyat)", "ar": "خمسة (khamsa)", "zh": "五 (wǔ)", "ja": "五 (go)" },
+    { "category": "Numbers", "en": "six (6)", "es": "seis", "fr": "six", "de": "sechs", "pt": "seis", "it": "sei", "ru": "шесть (shest)", "ar": "ستة (sitta)", "zh": "六 (liù)", "ja": "六 (roku)" },
+    { "category": "Numbers", "en": "seven (7)", "es": "siete", "fr": "sept", "de": "sieben", "pt": "sete", "it": "sette", "ru": "семь (sem)", "ar": "سبعة (sab'a)", "zh": "七 (qī)", "ja": "七 (nana)" },
+    { "category": "Numbers", "en": "eight (8)", "es": "ocho", "fr": "huit", "de": "acht", "pt": "oito", "it": "otto", "ru": "восемь (vosem)", "ar": "ثمانية (thamaniya)", "zh": "八 (bā)", "ja": "八 (hachi)" },
+    { "category": "Numbers", "en": "nine (9)", "es": "nueve", "fr": "neuf", "de": "neun", "pt": "nove", "it": "nove", "ru": "девять (devyat)", "ar": "تسعة (tis'a)", "zh": "九 (jiǔ)", "ja": "九 (kyū)" },
+    { "category": "Numbers", "en": "ten (10)", "es": "diez", "fr": "dix", "de": "zehn", "pt": "dez", "it": "dieci", "ru": "десять (desyat)", "ar": "عشرة (ashara)", "zh": "十 (shí)", "ja": "十 (jū)" },
+    { "category": "Numbers", "en": "twenty (20)", "es": "veinte", "fr": "vingt", "de": "zwanzig", "pt": "vinte", "it": "venti", "ru": "двадцать (dvadtsat)", "ar": "عشرون (ishrun)", "zh": "二十 (èrshí)", "ja": "二十 (nijū)" },
+    { "category": "Numbers", "en": "fifty (50)", "es": "cincuenta", "fr": "cinquante", "de": "fünfzig", "pt": "cinquenta", "it": "cinquanta", "ru": "пятьдесят (pyatdesyat)", "ar": "خمسون (khamsun)", "zh": "五十 (wǔshí)", "ja": "五十 (gojū)" },
+    { "category": "Numbers", "en": "hundred (100)", "es": "cien", "fr": "cent", "de": "hundert", "pt": "cem", "it": "cento", "ru": "сто (sto)", "ar": "مائة (mi'a)", "zh": "一百 (yībǎi)", "ja": "百 (hyaku)" },
+    { "category": "Weather", "en": "cold", "es": "frío", "fr": "froid", "de": "kalt", "pt": "frio", "it": "freddo", "ru": "холодно (kholodno)", "ar": "بارد (barid)", "zh": "冷 (lěng)", "ja": "寒い (samui)" },
+    { "category": "Weather", "en": "hot", "es": "caliente", "fr": "chaud", "de": "heiß", "pt": "quente", "it": "caldo", "ru": "жарко (zharko)", "ar": "حار (harr)", "zh": "热 (rè)", "ja": "暑い (atsui)" },
+    { "category": "Weather", "en": "rain", "es": "lluvia", "fr": "pluie", "de": "Regen", "pt": "chuva", "it": "pioggia", "ru": "дождь (dozhd)", "ar": "مطر (matar)", "zh": "雨 (yǔ)", "ja": "雨 (ame)" },
+    { "category": "Weather", "en": "snow", "es": "nieve", "fr": "neige", "de": "Schnee", "pt": "neve", "it": "neve", "ru": "снег (sneg)", "ar": "ثلج (thalj)", "zh": "雪 (xuě)", "ja": "雪 (yuki)" },
+    { "category": "Weather", "en": "wind", "es": "viento", "fr": "vent", "de": "Wind", "pt": "vento", "it": "vento", "ru": "ветер (veter)", "ar": "ريح (rih)", "zh": "风 (fēng)", "ja": "風 (kaze)" },
+    { "category": "Weather", "en": "storm", "es": "tormenta", "fr": "tempête", "de": "Sturm", "pt": "tempestade", "it": "tempesta", "ru": "буря / шторм (burya)", "ar": "عاصفة (asifa)", "zh": "暴风雨 (bàofēngyǔ)", "ja": "嵐 (arashi)" },
+    { "category": "Weather", "en": "flood", "es": "inundación", "fr": "inondation", "de": "Überschwemmung", "pt": "enchente", "it": "alluvione", "ru": "наводнение (navodneniye)", "ar": "فيضان (fayadan)", "zh": "洪水 (hóngshuǐ)", "ja": "洪水 (kōzui)" },
+    { "category": "Weather", "en": "ice", "es": "hielo", "fr": "glace", "de": "Eis", "pt": "gelo", "it": "ghiaccio", "ru": "лёд (lyod)", "ar": "جليد (jalid)", "zh": "冰 (bīng)", "ja": "氷 (kōri)" },
+    { "category": "Weather", "en": "sun", "es": "sol", "fr": "soleil", "de": "Sonne", "pt": "sol", "it": "sole", "ru": "солнце (solntse)", "ar": "شمس (shams)", "zh": "太阳 (tàiyáng)", "ja": "太陽 (taiyō)" },
+    { "category": "Weather", "en": "night", "es": "noche", "fr": "nuit", "de": "Nacht", "pt": "noite", "it": "notte", "ru": "ночь (noch)", "ar": "ليل (layl)", "zh": "夜晚 (yèwǎn)", "ja": "夜 (yoru)" },
+    { "category": "Food & Water", "en": "bread", "es": "pan", "fr": "pain", "de": "Brot", "pt": "pão", "it": "pane", "ru": "хлеб (khleb)", "ar": "خبز (khubz)", "zh": "面包 (miànbāo)", "ja": "パン (pan)" },
+    { "category": "Food & Water", "en": "salt", "es": "sal", "fr": "sel", "de": "Salz", "pt": "sal", "it": "sale", "ru": "соль (sol)", "ar": "ملح (milh)", "zh": "盐 (yán)", "ja": "塩 (shio)" },
+    { "category": "Food & Water", "en": "sugar", "es": "azúcar", "fr": "sucre", "de": "Zucker", "pt": "açúcar", "it": "zucchero", "ru": "сахар (sakhar)", "ar": "سكر (sukkar)", "zh": "糖 (táng)", "ja": "砂糖 (satō)" },
+    { "category": "Food & Water", "en": "rice", "es": "arroz", "fr": "riz", "de": "Reis", "pt": "arroz", "it": "riso", "ru": "рис (ris)", "ar": "أرز (aruzz)", "zh": "米饭 (mǐfàn)", "ja": "米 (kome)" },
+    { "category": "Food & Water", "en": "milk", "es": "leche", "fr": "lait", "de": "Milch", "pt": "leite", "it": "latte", "ru": "молоко (moloko)", "ar": "حليب (halib)", "zh": "牛奶 (niúnǎi)", "ja": "牛乳 (gyūnyū)" },
+    { "category": "Food & Water", "en": "boil", "es": "hervir", "fr": "bouillir", "de": "kochen", "pt": "ferver", "it": "bollire", "ru": "кипятить (kipyatit)", "ar": "يغلي (yaghli)", "zh": "煮沸 (zhǔfèi)", "ja": "沸かす (wakasu)" },
+    { "category": "People & Family", "en": "family", "es": "familia", "fr": "famille", "de": "Familie", "pt": "família", "it": "famiglia", "ru": "семья (semya)", "ar": "عائلة (a'ila)", "zh": "家庭 (jiātíng)", "ja": "家族 (kazoku)" },
+    { "category": "People & Family", "en": "child", "es": "niño / niña", "fr": "enfant", "de": "Kind", "pt": "criança", "it": "bambino", "ru": "ребёнок (rebyonok)", "ar": "طفل (tifl)", "zh": "孩子 (háizi)", "ja": "子ども (kodomo)" },
+    { "category": "People & Family", "en": "baby", "es": "bebé", "fr": "bébé", "de": "Baby", "pt": "bebê", "it": "neonato", "ru": "младенец (mladenets)", "ar": "رضيع (radi)", "zh": "婴儿 (yīng'ér)", "ja": "赤ちゃん (akachan)" },
+    { "category": "People & Family", "en": "mother", "es": "madre", "fr": "mère", "de": "Mutter", "pt": "mãe", "it": "madre", "ru": "мать (mat)", "ar": "أم (umm)", "zh": "母亲 (mǔqīn)", "ja": "母 (haha)" },
+    { "category": "People & Family", "en": "father", "es": "padre", "fr": "père", "de": "Vater", "pt": "pai", "it": "padre", "ru": "отец (otets)", "ar": "أب (ab)", "zh": "父亲 (fùqīn)", "ja": "父 (chichi)" },
+    { "category": "People & Family", "en": "pregnant", "es": "embarazada", "fr": "enceinte", "de": "schwanger", "pt": "grávida", "it": "incinta", "ru": "беременна (beremenna)", "ar": "حامل (hamil)", "zh": "怀孕 (huáiyùn)", "ja": "妊娠中 (ninshinchū)" },
+    { "category": "Essentials", "en": "yes", "es": "sí", "fr": "oui", "de": "ja", "pt": "sim", "it": "sì", "ru": "да (da)", "ar": "نعم (na'am)", "zh": "是 (shì)", "ja": "はい (hai)" },
+    { "category": "Essentials", "en": "no", "es": "no", "fr": "non", "de": "nein", "pt": "não", "it": "no", "ru": "нет (nyet)", "ar": "لا (la)", "zh": "不 (bù)", "ja": "いいえ (iie)" },
+    { "category": "Essentials", "en": "thank you", "es": "gracias", "fr": "merci", "de": "danke", "pt": "obrigado", "it": "grazie", "ru": "спасибо (spasibo)", "ar": "شكراً (shukran)", "zh": "谢谢 (xièxie)", "ja": "ありがとう (arigatō)" }
+  ]
+}
